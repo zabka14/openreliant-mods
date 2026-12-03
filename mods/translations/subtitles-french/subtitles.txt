@@ -4573,3 +4573,1443 @@ ms_roo3101 = Je suis touché ! Je m'éjecte !
 ms_win2110 = On a tout raté, les gars. On rentre au Reliant.
 # Traduit de l'anglais : la VF n'a pas cette réplique.
 ms_win41108 = Voilà ce que j'aime entendre.
+
+# Vidéos et scènes d'Enriquez : briefings, news, chapitres, cérémonies et hangars, minutés en secondes
+
+# foster.bik
+foster.bik@4.07-6.87 = Capitaine, je détecte un grand nombre de vaisseaux.
+foster.bik@7.27-8.79 = On dirait qu'ils évacuent le Reliant.
+foster.bik@9.51-11.27 = Ah, les rats quittent le navire.
+foster.bik@11.75-15.11 = Donne l'ordre au Yevstafiy et au Kiev de poursuivre le
+foster.bik@15.11-17.27 = Victorious une fois que nous nous serons occupés du Reliant.
+foster.bik@17.67-19.59 = Quand les torpilles seront à la portée de tir.
+foster.bik@20.39-22.15 = Armés et prêts à lancer, capitaine.
+foster.bik@22.79-24.29 = Excellent.
+foster.bik@30.89-33.13 = Tiens donc, qu'est-ce que c'est que ça?
+foster.bik@34.73-36.23 = oui
+foster.bik@41.90-43.40 = D'accord.
+foster.bik@42.78-44.28 = On dirait qu'ils veulent se battre.
+foster.bik@45.02-46.54 = Capitaine, nous sommes à portée.
+foster.bik@47.26-48.76 = Feu.
+foster.bik@50.83-52.99 = Est-ce que c'est comme ça que l'on traite un vieil ami ?
+foster.bik@65.80-67.40 = Touché, capitaine.
+foster.bik@67.40-71.16 = Capitaine, je détecte quatre torpilles qui m'ont qui approche.
+foster.bik@74.03-77.71 = Notre moteur bâbord a été touché, capitaine.
+foster.bik@78.19-80.43 = Bon sang, préparez une seconde salve.
+foster.bik@80.59-82.09 = Capitaine, nous sommes trop près.
+foster.bik@82.11-84.03 = Nous allons être pris dans le souffle de l'explosion.
+foster.bik@84.19-86.19 = Capitaine, il faut nous éloigner.
+foster.bik@86.19-87.69 = Il faut l'éviter.
+foster.bik@86.27-87.77 = Remontez tout de suite.
+foster.bik@88.62-90.62 = Capitaine, nous ne pouvons pas remonter assez vite.
+foster.bik@91.88-96.60 = Oh non, Arcastiens, allez ma lune, encore quelques petites secondes.
+
+# New_a y trans.bik
+new_a y trans.bik@13.43-14.93 = Je serai bref pilote.
+new_a y trans.bik@15.56-19.72 = Vous êtes une gêne pour nos opérations et faites honte à votre unité.
+new_a y trans.bik@20.28-22.36 = Je préférerais ne pas avoir affaire à cela.
+new_a y trans.bik@23.55-26.43 = Mais vous ne me laissez pas le choix.
+new_a y trans.bik@27.85-32.57 = J'ai autorisé votre transfert vers une autre unité exécutable immédiatement.
+new_a y trans.bik@34.20-35.70 = Soldat, hop!
+
+# New_black eagle.bik
+new_black eagle.bik@8.14-9.64 = Rapô.
+new_black eagle.bik@10.89-12.73 = Ravi de vous voir ici, pilote.
+new_black eagle.bik@13.37-16.97 = Vos faits d'armes ont été portés à mon attention par le commandant Enriquez,
+new_black eagle.bik@17.85-20.81 = et je suis heureux de vous informer que le commandement a jugé
+new_black eagle.bik@20.81-24.65 = bon de vous remettre cette récompense pour vos actions au combat.
+new_black eagle.bik@25.53-29.77 = Pour votre courage au combat, je vous remets l'aigle noir.
+new_black eagle.bik@30.73-32.23 = Félicitations.
+
+# New_Chapter1.bik
+new_chapter1.bik@1.23-3.39 = Hommes et femmes de l'Alliance, comme vous le savez,
+new_chapter1.bik@3.39-6.11 = ces derniers mois ont été les plus sombres de l'histoire de l'Alliance.
+new_chapter1.bik@6.67-11.39 = Le système solaire tout entier est entré en guerre et nos pertes sont très élevées.
+new_chapter1.bik@12.11-14.19 = Les forces de la coalition ont frappé sur tous les fronts.
+new_chapter1.bik@14.67-16.51 = Malgré les efforts héroïques de nos troupes,
+new_chapter1.bik@16.83-19.31 = la Terre et nos principales colonies sont sous le joug de l'ennemi.
+new_chapter1.bik@20.43-24.27 = Malgré ces importants revers, l'Alliance est regroupée et l'opération
+new_chapter1.bik@24.35-27.39 = Bouclier nous a permis de commencer à renforcer la flotte alliée.
+new_chapter1.bik@28.19-32.43 = Grâce à vos efforts, des vaisseaux alliés de l'ensemble du système ont réussi
+new_chapter1.bik@32.43-36.19 = à s'échapper vers Triton et nous pouvons maintenant reconstituer la flotte.
+new_chapter1.bik@37.32-42.12 = Même si l'ordre du jour est au regroupement, nos forces ont malgré tout commencé à contre-attaquer.
+new_chapter1.bik@43.34-46.86 = Notre groupe de vaisseaux a avancé et infligé de très lourdes pertes aux escadrons
+new_chapter1.bik@46.86-51.10 = ennemis autour de Triton, et surtout la destruction du CS Lenin par les Ronins.
+new_chapter1.bik@51.82-53.66 = Continuez tout et tous à faire du bon travail.
+
+# New_Chapter1_thread1.bik
+new_chapter1_thread1.bik@0.16-3.60 = Il semblerait que nos escadrons de choc ne soient pas les seuls victorieux.
+new_chapter1_thread1.bik@4.32-8.72 = Nous venons d'apprendre que les volontaires du 45e viennent de détruire le CS Rameses.
+new_chapter1_thread1.bik@9.69-11.19 = Très bon travail, les gars.
+
+# new_chapter2.bik
+new_chapter2.bik@0.81-2.33 = Hommes et femmes de l'Alliance, bienvenue.
+new_chapter2.bik@2.65-4.97 = Il semble que les félicitations soient à l'ordre du jour.
+new_chapter2.bik@5.69-10.33 = À l'exception de quelques revers mineurs, l'opération Bouclier a été un succès total.
+new_chapter2.bik@11.05-14.09 = Plus de 45% de la flotte alliée est en sécurité sur Triton,
+new_chapter2.bik@14.73-18.81 = ce qui n'est pas un mince exploit si l'on considère les défaites que nous avons essuyées au début du conflit.
+new_chapter2.bik@19.13-21.13 = Nous avons maintenant pris l'offensive contre l'ennemi.
+new_chapter2.bik@21.71-23.87 = Comme la coalition nous domine en nombre et en armement,
+new_chapter2.bik@24.11-26.51 = nous avons utilisé contre elle la tactique des frappes éclair.
+new_chapter2.bik@27.98-29.82 = Ses pertes n'ont cessé d'augmenter et,
+new_chapter2.bik@29.82-32.22 = comme nous harcelons ces lignes de communication et d'approvisionnement,
+new_chapter2.bik@32.46-35.02 = sa flotte avancée a été forcée de se replier sur Titan.
+new_chapter2.bik@36.36-37.86 = Une dernière chose.
+new_chapter2.bik@37.56-41.32 = Félicitations aux volontaires du 45e que nous surnommerons désormais
+new_chapter2.bik@41.32-44.36 = les Tigres volants en hommage au héros de la Seconde Guerre mondiale.
+new_chapter2.bik@45.08-48.20 = Ce nouvel escadron semble bien décidé à gagner la guerre à lui tout seul.
+new_chapter2.bik@49.67-52.31 = Son nombre de victoires par pilote talonne celui des vampires.
+new_chapter2.bik@53.11-55.27 = Continuez à faire du bon travail, hommes et femmes de l'Alliance.
+
+# new_chapter2_thread1.bik
+new_chapter2_thread1.bik@0.16-3.36 = Les rapports ont confirmé que les Vampires, avec le soutien des Tigres,
+new_chapter2_thread1.bik@3.76-8.48 = ont localisé et totalement détruit le CS Kzar, un super vaisseau ennemi de classe 1.
+new_chapter2_thread1.bik@9.44-14.40 = Encore trois semaines et le Kzar devenait le nouveau vaisseau mère de la flotte avancée de la coalition.
+new_chapter2_thread1.bik@15.20-17.04 = On dirait qu'ils vont devoir le remplacer.
+
+# new_chapter2_thread2.bik
+new_chapter2_thread2.bik@0.17-4.25 = Les rapports ont confirmé que le CS Krasnaya, un vaisseau de seconde classe,
+new_chapter2_thread2.bik@4.33-8.57 = a été détruit lors d'une opération menée par les vampires provenant de l'ANS Bremen.
+new_chapter2_thread2.bik@9.13-11.37 = Heureusement, les Tigres étaient également là pour aider les
+new_chapter2_thread2.bik@11.37-15.53 = vampires et apparemment leur collaboration est parfaitement efficace.
+new_chapter2_thread2.bik@15.85-17.35 = Bien joué les gars.
+
+# new_chapter2_thread3.bik
+new_chapter2_thread3.bik@0.27-1.77 = Une dernière chose.
+new_chapter2_thread3.bik@1.47-6.03 = Lors d'une récente bataille, les Tigres se sont retrouvés face à face avec un escadron de la Garde Noire.
+new_chapter2_thread3.bik@6.75-11.47 = Non seulement ils sont sortis victorieux du combat, mais ils ont descendu l'as de la collision Nikolai Petrov.
+new_chapter2_thread3.bik@11.87-13.37 = Bien joué, quarante cinquième.
+
+# new_chapter3.bik
+new_chapter3.bik@1.16-2.76 = Hommes et femmes de l'Alliance, bienvenue.
+new_chapter3.bik@3.16-5.32 = Les efforts pour la libération de Titan continuent.
+new_chapter3.bik@6.28-10.76 = Lors de combats très durs, la flotte avancée de la coalition a été presque entièrement détruite.
+new_chapter3.bik@11.64-13.96 = Malheureusement, ces succès ont coûté très cher.
+new_chapter3.bik@14.36-19.56 = Nous sommes heureux d'annoncer la perte des As de l'Alliance, les Vampires, avec leur vaisseau mère le Bremen.
+new_chapter3.bik@20.36-22.12 = Les rapports sont incomplets pour le moment,
+new_chapter3.bik@22.36-25.56 = mais il est presque certain que la Garde Noire y soit pour quelque chose.
+new_chapter3.bik@26.52-28.60 = Nous avons également perdu la ANS Reliant.
+new_chapter3.bik@29.48-36.20 = L'escadron des Tigres a pu évacuer son bord avant que le courageux capitaine Foster n'éproune le CS Spartak.
+new_chapter3.bik@36.60-38.10 = Les deux vaisseaux ont été détruits.
+new_chapter3.bik@38.92-44.12 = Ce sacrifice ultime a certainement sauvé d'une destruction certaine la ANS Victorious déjà très endommagée.
+new_chapter3.bik@45.00-47.40 = Capitaine Foster, toute l'Alliance vous salue.
+
+# new_chapter3_thread1.bik
+new_chapter3_thread1.bik@0.00-4.80 = Nous sommes heureux d'annoncer que le colonel McGann et son escadron de rebelles ont finalement été éliminés.
+new_chapter3_thread1.bik@5.28-7.52 = Cette bande de déserteurs et de mercenaires a été un
+new_chapter3_thread1.bik@7.52-10.00 = problème constant pour l'Alliance depuis le début du conflit.
+new_chapter3_thread1.bik@10.72-15.04 = Le sort leur a joué un tour lorsqu'ils ont été interceptés et balayés par les Tigres.
+new_chapter3_thread1.bik@15.36-18.24 = Il semble que ces derniers avaient de vieux comptes à régler.
+
+# new_chapter3_thread2.bik
+new_chapter3_thread2.bik@0.00-1.50 = Une toute dernière nouvelle.
+new_chapter3_thread2.bik@1.44-4.24 = Une autre cible prioritaire, très certainement une installation de
+new_chapter3_thread2.bik@4.24-7.44 = technologie militaire de la coalition, a été localisée et détruite.
+new_chapter3_thread2.bik@8.62-13.26 = Bien qu'il ne se prononce pas, il est certain que le haut commandement de l'Alliance dormira mieux cette nuit.
+
+# new_chapter4.bik
+new_chapter4.bik@0.08-1.58 = Hommes et femmes de l'Alliance, bienvenue.
+new_chapter4.bik@1.92-3.44 = La bataille de Titan continue.
+new_chapter4.bik@3.68-5.18 = La lutte a été féroce.
+new_chapter4.bik@5.44-9.76 = La flotte avançait à concentrer ses attaques contre les plateformes de défense en orbite autour de Titan.
+new_chapter4.bik@10.95-14.15 = Le canon ionique de la coalition, nom de code Dark Rain,
+new_chapter4.bik@14.23-16.87 = menaçait tout particulièrement notre progression sur Titan.
+new_chapter4.bik@17.99-22.31 = Dark Rain a finalement été localisé et détruit par les escadrons de notre flotte avancée.
+new_chapter4.bik@22.95-24.95 = Sa destruction nous a malheureusement coûté cher.
+new_chapter4.bik@25.35-26.85 = La perte de l'ANS Victorious.
+new_chapter4.bik@27.83-29.67 = Nous nous souviendrons tous de ce sacrifice.
+new_chapter4.bik@31.11-34.71 = Lors de la campagne, l'amiral Kulov, initiateur de la trahison de Deimos,
+new_chapter4.bik@34.87-37.83 = a été fait prisonnier par des unités de notre flotte avancée.
+new_chapter4.bik@38.15-42.07 = Les rapports indiquent qu'il était en tournée pour soutenir le moral de la ligne de front de la coalition.
+new_chapter4.bik@42.79-45.27 = C'est sans nul doute une excellente nouvelle pour l'Alliance.
+new_chapter4.bik@46.31-50.39 = Les défenses orbitales de la coalition autour de Titan ayant été éliminées dans leur totalité,
+new_chapter4.bik@50.55-53.03 = la construction de Fort Bear a reçu le feu vert.
+new_chapter4.bik@53.59-55.59 = La libération de Titan devrait commencer sous peu.
+new_chapter4.bik@56.39-60.39 = Nous pouvons voir à l'écran la force spéciale avancée prenant position tout près de Titan.
+new_chapter4.bik@61.67-64.39 = Hommes et femmes de l'Alliance, poursuivez votre effort.
+
+# New_chapter5.bik
+new_chapter5.bik@0.81-2.73 = Hommes et femmes de l'Alliance, bienvenue.
+new_chapter5.bik@3.29-5.05 = Titan est maintenant complètement libéré.
+new_chapter5.bik@5.69-9.53 = Le 23 mars à 16 heures, la reconquête de Titan a débuté.
+new_chapter5.bik@10.33-11.83 = Les combats ont été difficiles.
+new_chapter5.bik@12.09-15.61 = Les défenseurs ont cessé toute résistance dès qu'ils ont appris que les secours de la
+new_chapter5.bik@15.61-20.49 = coalition avaient été interceptés et détruits par des escadrons avancés de notre flotte.
+new_chapter5.bik@21.85-24.73 = Toutes les poches de résistance de la coalition ayant été éliminées,
+new_chapter5.bik@24.89-28.09 = le drapeau de l'Alliance flotte de nouveau sur la capitale de Titan.
+new_chapter5.bik@28.97-33.29 = Nous voyons ici l'amiral Caldwell décorant les troupes du contingent français des forces d'invasion.
+new_chapter5.bik@34.63-38.23 = Ces hommes courageux ont été impliqués dans les combats les plus difficiles de la base Carter.
+new_chapter5.bik@39.03-42.23 = Maintenant que Titan est libéré et que Fort Baxter est presque terminé,
+new_chapter5.bik@42.39-44.55 = les préparatifs sont en cours pour l'attaque de Jupiter.
+new_chapter5.bik@45.67-49.83 = Certains de nos pilotes faits prisonniers par la coalition et libérés lors d'un raid contre le Saladin,
+new_chapter5.bik@49.83-52.87 = le vaisseau prison de la coalition, vont prendre part à cette attaque.
+new_chapter5.bik@53.83-58.23 = L'un de ces prisonniers de guerre n'est autre que Klaus Steiner, pourtant présumé mort au combat.
+new_chapter5.bik@58.79-60.55 = Espérons qu'il regagne vite dans son cockpit.
+new_chapter5.bik@61.77-63.27 = Une nouvelle moins réjouissante.
+new_chapter5.bik@63.69-66.81 = L'amiral Kulov, à l'origine de la trahison de Deimos, s'est échappé.
+new_chapter5.bik@67.53-71.05 = Les rapports sont incomplets, mais il est probable que lors de son transfert vers Triton,
+new_chapter5.bik@71.05-75.21 = son escorte ait été attaquée par un escadron de la coalition, peut-être même la Garde Noire.
+new_chapter5.bik@76.23-79.51 = Les Ronins qui composaient l'escadron d'escorte ont tous péri dans l'embuscade.
+new_chapter5.bik@81.29-83.69 = En représailles à l'embuscade dressée contre les Rollins,
+new_chapter5.bik@83.77-87.93 = les ANS Yamato et Mitchell ont attaqué la seconde flotte de la coalition.
+new_chapter5.bik@88.49-91.93 = Lors d'une opération audacieuse employant des bombardiers torpilleurs pris à l'ennemi,
+new_chapter5.bik@92.17-96.41 = les Tigres ont réussi à détruire le vaisseau amiral de la coalition, le CS Varyag.
+new_chapter5.bik@96.81-100.57 = Ce poilu hormis hors de combat, le Yamato et le Mitchell ont pu lancer l'offensive.
+new_chapter5.bik@101.29-105.69 = Dans la bataille qui a suivi, le reste de la seconde flotte de la coalition a été entièrement détruit.
+new_chapter5.bik@106.09-108.41 = L'Alliance, quant à elle, a perdu la ANS Endeavor.
+new_chapter5.bik@109.90-114.22 = Avec la destruction de la seconde flotte de la coalition, notre objectif final est maintenant Vénus.
+new_chapter5.bik@114.78-117.34 = Hommes et femmes de l'Alliance, courage, la victoire est proche.
+
+# new_chapter6.bik
+new_chapter6.bik@0.24-4.40 = Il y a deux semaines, le Yamato avait dû regagner Fort Baxter pour des réparations.
+new_chapter6.bik@5.04-9.52 = Beaucoup pensaient qu'il ne reviendrait jamais de ce que certains appelaient une mission suicide.
+new_chapter6.bik@10.48-15.28 = Mais comme le montre ce reportage, le Yamato a survécu et mérite d'être accueilli en héros.
+new_chapter6.bik@17.23-21.55 = Ici le colonel Carl Bradwell qui vous dit au revoir au nom de ACN.
+
+# new_chapter6_thread1.bik
+new_chapter6_thread1.bik@0.23-4.39 = Il y a deux semaines, nous avons fêté dans toute l'Alliance la victoire des Tigres volants qui,
+new_chapter6_thread1.bik@4.39-7.99 = lors d'un raid audacieux, ont détruit le QG de la coalition sur Jupiter.
+new_chapter6_thread1.bik@8.87-12.23 = Une attaque qui, avec la libération des lunes de Jupiter par les flottes avancées,
+new_chapter6_thread1.bik@12.55-14.31 = a permis de remettre les pans du lalleur.
+
+# new_chapter6_thread2.bik
+new_chapter6_thread2.bik@0.17-3.61 = L'enthousiasme est à son comble avec l'annonce de la mort de l'amiral Kulov,
+new_chapter6_thread2.bik@3.93-7.61 = l'un des officiers les plus gradés de la coalition et le criminel de guerre
+new_chapter6_thread2.bik@7.61-11.13 = responsable de l'atroce massacre de la base Kennedy au début du conflit.
+
+# new_chapter6_thread3.bik
+new_chapter6_thread3.bik@0.27-4.67 = L'as de la coalition, Ivan Petrov, dit le boucher, a été tué durant l'attaque.
+new_chapter6_thread3.bik@4.83-8.75 = Sa mort a enfin mis un terme à la longue bataille qui opposait les Tigres et la Garde noire.
+
+# new_chapter6_thread4.bik
+new_chapter6_thread4.bik@0.00-4.24 = Les rapports du commandement de l'Alliance indiquent malheureusement la perte de Klaus Steiner,
+new_chapter6_thread4.bik@4.32-7.36 = mort en aidant les Tigres à détruire le quartier général de la coalition.
+new_chapter6_thread4.bik@7.92-11.20 = Le chef d'escadre Steiner recevra la médaille d'honneur à titre posthume,
+new_chapter6_thread4.bik@11.68-13.84 = la récompense la plus prestigieuse de l'Alliance.
+
+# new_chapter6_thread5.bik
+new_chapter6_thread5.bik@0.75-5.63 = L'as légendaire Klaus Steiner a annoncé aujourd'hui qu'il ajouterait son nom au tableau de vol des Tigres.
+new_chapter6_thread5.bik@5.95-9.71 = Cette alliance va certainement semer la terreur dans les rangs des chasseurs de la coalition.
+
+# New_funeral.bik
+new_funeral.bik@2.57-5.69 = Nous sommes réunis aujourd'hui pour honorer la mémoire de l'un des nôtres,
+new_funeral.bik@6.49-9.69 = qui a fait le sacrifice de sa vie en combattant pour l'Alliance.
+new_funeral.bik@12.27-13.77 = Nous nous souviendrons.
+new_funeral.bik@14.33-18.73 = C'est avec une grande tristesse, mais une immense fierté, que nous disons adieu à notre camarade.
+new_funeral.bik@20.52-22.02 = Garde à vous.
+
+# New_funeral2.bik
+new_funeral2.bik@1.96-5.24 = Aujourd'hui, nous honorons la mémoire d'un camarade tué au combat,
+new_funeral2.bik@5.24-8.36 = un pilote doué qui a donné sa vie pour la cause que nous partageons tous.
+new_funeral2.bik@8.84-12.44 = Sa mort doit renforcer notre détermination à vaincre notre ennemi.
+new_funeral2.bik@18.63-20.13 = Gardez-vous.
+
+# New_intro.bik
+new_intro.bik@8.36-9.86 = Le colonel Bradwell.
+new_intro.bik@9.48-10.98 = Les dernières informations de ACN.
+new_intro.bik@11.48-15.80 = La coalition a signé le traité de Balma qui va mettre fin à des décennies de conflit colonial.
+new_intro.bik@16.52-21.32 = Les dignitaires de la coalition vont arriver sur la lune de Jupiter Europe pour cet événement historique.
+new_intro.bik@21.88-25.48 = Partout dans le système solaire, les flottes de l'Alliance ont été démobilisées.
+new_intro.bik@25.96-30.76 = La coalition de l'Est, dirigée par l'amiral Kulov, arrive en ce moment même pour la signature du traité.
+new_intro.bik@32.79-34.29 = Il a vu l'amiral Kulov.
+new_intro.bik@34.15-35.65 = Ici la patrouille de la base Kennedy.
+new_intro.bik@35.35-37.11 = Nous sommes prêts à vous escorter jusqu'à la surface.
+new_intro.bik@37.83-40.71 = Ces imbéciles de l'Alliance.
+new_intro.bik@41.19-42.69 = Commandant Romanov.
+new_intro.bik@42.79-44.29 = Lancez l'attaque.
+new_intro.bik@44.47-45.97 = Oui amiral.
+new_intro.bik@45.75-47.25 = Lieutenant chef.
+new_intro.bik@46.63-48.63 = Ordonnez au groupe d'assaut de se démasquer.
+new_intro.bik@58.76-60.26 = Attendez, ça ne date pas.
+new_intro.bik@98.54-100.30 = Les objectifs principaux ont été atteints.
+new_intro.bik@100.62-102.86 = Nous attaquons les objectifs secondaires sur tous les fronts.
+new_intro.bik@103.98-108.06 = Amiral Kulov, votre stratégie fonctionne à merveille.
+new_intro.bik@108.46-111.26 = Nous avons pris les forces de l'Alliance par surprise.
+new_intro.bik@111.50-113.18 = Ce qui reste bat en retraite.
+new_intro.bik@113.66-116.06 = Monsieur, l'amiral Petrov de l'avant-garde nous informe
+new_intro.bik@116.06-118.22 = que les flottes françaises et italiennes ont été détruites.
+new_intro.bik@118.30-120.94 = Il demande des vaisseaux supplémentaires pour abriter les prisonniers.
+new_intro.bik@122.86-124.36 = Exécutez-les tous.
+new_intro.bik@124.38-128.38 = Nous n'avons pas le temps de faire des prisonniers.
+new_intro.bik@132.33-138.17 = Malgré une résistance acharnée, la base Kennedy a finalement succombé sous les assauts répétés de l'ennemi.
+new_intro.bik@139.27-141.11 = Il n'y a apparemment aucun survivant.
+new_intro.bik@142.38-145.10 = Les leaders de l'Alliance ont admis que l'espoir d'une
+new_intro.bik@145.10-148.78 = fin pacifique du conflit a disparu avec la chute de Repa.
+new_intro.bik@149.80-152.92 = Nous venons de recevoir une requête urgente du haut commandement de l'Alliance.
+new_intro.bik@153.32-156.76 = Tous les civils ayant une expérience quelconque du pilotage doivent se rendre
+new_intro.bik@156.76-160.04 = au centre de recrutement le plus proche pour une évaluation de leurs compétences.
+new_intro.bik@160.60-162.12 = L'Alliance a besoin de.
+new_intro.bik@162.35-166.20 = ANS Reliant, ici la navette Delta 9 de l'Alliance demandant l'autorisation d'atterrir.
+new_intro.bik@166.76-169.16 = Navette Delta 9, vous êtes autorisé à atterrir.
+new_intro.bik@170.73-172.23 = Ah.
+new_intro.bik@180.14-181.64 = Capitaine sur le pont.
+new_intro.bik@183.39-184.89 = Quoi, qu'est-ce qu'on a ?
+new_intro.bik@186.87-188.37 = Repos.
+new_intro.bik@189.03-193.67 = Volontaires du 45e, j'me fiche de savoir d'où vous venez.
+new_intro.bik@194.23-196.39 = Vous faites partie de la marine.
+new_intro.bik@197.45-203.93 = My family, nous avons une longue histoire et nous devons combattre pour la défendre.
+new_intro.bik@204.17-207.85 = Mais surtout, nous sommes le dernier espoir de notre peuple.
+new_intro.bik@209.42-210.92 = Commandant Enriquez.
+new_intro.bik@212.59-214.09 = Je suis votre chef d'escadron.
+new_intro.bik@214.76-216.26 = Débriefing à six heures.
+new_intro.bik@217.08-218.58 = Bienvenue à bord du Reliant.
+new_intro.bik@219.32-220.82 = Lieutenant commandant.
+new_intro.bik@220.44-221.94 = Dame.
+new_intro.bik@221.56-223.88 = Attribuez les quartiers pour que les recrues puissent s'installer.
+new_intro.bik@224.92-226.42 = C'est tout.
+new_intro.bik@226.28-227.78 = Rampez.
+new_intro.bik@227.56-229.06 = Prêts, dames.
+new_intro.bik@228.92-230.42 = Recrues.
+new_intro.bik@230.36-232.20 = Remplissez les rangs.
+new_intro.bik@232.52-234.02 = Et suivez-moi.
+
+# New_legion.bik
+new_legion.bik@9.34-10.84 = Pilote.
+new_legion.bik@11.08-12.58 = Gardev.
+new_legion.bik@13.69-17.29 = Vrais sans exploits ont été remarqués par le haut commandement.
+new_legion.bik@18.35-22.67 = Vous avez servi ce vaisseau et la quarante cinquième avec courage.
+new_legion.bik@24.01-25.51 = Bien joué, pilote.
+new_legion.bik@26.38-27.88 = Commandant Enriquez.
+new_legion.bik@28.97-32.97 = Pour vos actions contre l'ennemi, je vous remets la croix du service militaire.
+new_legion.bik@36.23-37.73 = Continuez comme ça, pilote.
+
+# New_m01.bik
+new_m01.bik@0.00-3.92 = Ok les gars, plus de simulateur ni de cible d'entraînement.
+new_m01.bik@4.72-7.28 = À partir de maintenant, votre nom de code est escadron Alpha.
+new_m01.bik@7.52-9.02 = J'espère que vous êtes prêts les recrues.
+new_m01.bik@9.93-11.85 = Vous allez prendre part à l'opération Bouclier.
+new_m01.bik@12.57-16.09 = Nous avons l'ordre de sécuriser la zone de Triton, le satellite de Neptune,
+new_m01.bik@16.49-18.97 = et de protéger tous les vaisseaux de l'Alliance qui s'y dirigent.
+new_m01.bik@19.21-22.25 = Des scanners longue portée ont signalé la présence d'un convoi qui serait
+new_m01.bik@22.25-25.13 = vraisemblablement formé par les survivants de la flotte britannique.
+new_m01.bik@25.61-29.05 = Qu'ils aient réussi à aller si loin sans être protégés par des chasseurs relève du miracle.
+new_m01.bik@29.45-32.01 = Votre mission est d'assurer qu'ils arrivent sains et saufs jusqu'à Neptune.
+new_m01.bik@32.81-36.41 = Les rapports des renseignements militaires indiquent que le convoi se compose
+new_m01.bik@36.41-39.69 = d'un vaisseau de transport lourd et de plusieurs vaisseaux de transport léger.
+new_m01.bik@40.09-43.69 = Après lancement, votre premier objectif sera de rejoindre le convoi.
+new_m01.bik@44.33-46.17 = Une fois que vous serez entré en contact,
+new_m01.bik@46.41-51.21 = mettez-vous en position d'escorte et protégez le convoi jusqu'à Fort Sherman, où vous serez relevé.
+new_m01.bik@53.10-58.14 = Si vous tombez sur l'ennemi, attaquez-vous d'abord aux bombardiers torpilleurs, puis aux chasseurs.
+new_m01.bik@59.45-60.95 = C'est clair pour tout le monde.
+new_m01.bik@61.29-62.79 = Tous à vos cockpits.
+
+# New_m02.bik
+new_m02.bik@0.08-2.40 = Ok, installez-vous et écoutez-moi bien.
+new_m02.bik@3.63-8.43 = Comme vous le savez, c'est principalement vers Neptune que se dirigent les derniers éléments de notre flotte.
+new_m02.bik@8.75-12.43 = C'est donc une zone de grande activité pour les escadrons de chasseurs de la coalition.
+new_m02.bik@13.77-16.73 = Votre mission est de quadriller le secteur pour localiser tous
+new_m02.bik@16.73-19.93 = les vaisseaux de l'Alliance et de les escorter jusqu'à Fort Baxter.
+new_m02.bik@20.97-22.47 = Vous ne serez pas seul.
+new_m02.bik@23.05-27.29 = Le centre de commandement des opérations pense qu'il vaut mieux que vous soyez associé à des vétérans.
+new_m02.bik@27.61-30.09 = L'escadron américain des Pumas vous accompagnera.
+new_m02.bik@30.65-32.89 = Ils veulent que vous soyez encadré par des professionnels.
+new_m02.bik@33.45-36.33 = Le chef des Pumas, Jake Tanner, commandera cette mission.
+new_m02.bik@37.13-38.63 = Obéissez-lui.
+new_m02.bik@39.37-40.87 = Ok pour tout le monde.
+new_m02.bik@41.55-43.07 = Alors, tous à vos chasseurs.
+
+# New_m03.bik
+new_m03.bik@0.08-1.58 = Ok les gars, on commence.
+new_m03.bik@2.54-5.42 = Nous avons reçu des ordres du centre de commandement des opérations.
+new_m03.bik@5.82-10.14 = Vous devez localiser la boîte noire du Mantis, un vaisseau de commandement de l'Alliance qui manque à l'appel.
+new_m03.bik@10.86-15.50 = Le signal provenant du Mantis a été perdu après avoir lancé un appel de détresse.
+new_m03.bik@15.90-20.30 = Les renseignements militaires redoutent qu'un groupe de la coalition n'agisse derrière nos lignes.
+new_m03.bik@20.78-23.02 = Alpha est là pour renforcer les Vampires.
+new_m03.bik@24.36-27.48 = Votre premier objectif est de rejoindre les Vampires et de
+new_m03.bik@27.56-30.44 = quadriller la zone autour de la dernière position connue du Mantis.
+new_m03.bik@30.92-35.16 = Une fois que vous aurez localisé l'enregistreur de données, retournez immédiatement à la base.
+new_m03.bik@35.56-38.44 = Les renseignements militaires ont fait de cette mission une priorité.
+new_m03.bik@38.68-40.68 = Ils veulent absolument connaître le contenu de la boîte
+new_m03.bik@40.68-43.48 = noire pour savoir exactement ce qui est arrivé au Mantis.
+new_m03.bik@43.80-46.28 = Le chef d'escadron Steiner sera aux commandes de la mission.
+new_m03.bik@47.00-48.50 = C'est clair pour tout le monde ?
+new_m03.bik@48.55-50.05 = Tous à vos cockpits.
+
+# New_m04.bik
+new_m04.bik@0.00-2.00 = Regardez l'écran et écoutez-moi bien.
+new_m04.bik@2.96-6.08 = Une partie de nos défenses avancées se trouve dans un angle mort.
+new_m04.bik@6.48-9.60 = Les renseignements militaires envoient l'un de nos escadrons d'installation radar,
+new_m04.bik@9.76-11.68 = les Condors, pour résoudre le problème.
+new_m04.bik@12.00-14.56 = Notre boulot est de fournir une couverture avec nos chasseurs.
+new_m04.bik@15.28-18.08 = Vous avez rendez-vous avec les Condors au point de navigation un.
+new_m04.bik@18.89-21.93 = Un contingent gendarme Alpha partira reconnaître la zone de largage,
+new_m04.bik@22.17-25.69 = tandis que le reste de l'escadron restera en arrière pour couvrir les Condors.
+new_m04.bik@26.63-28.23 = Une fois que la zone sera balayée,
+new_m04.bik@28.55-32.39 = les Condors commenceront à déployer les satellites de surveillance monotourelles.
+new_m04.bik@33.11-36.39 = Votre principale mission est de surveiller d'éventuelles approches de l'ennemi.
+new_m04.bik@36.71-38.63 = Le cas échéant, vous devrez les descendre.
+new_m04.bik@39.27-41.03 = Une fois que les satellites seront installés,
+new_m04.bik@41.27-45.19 = vous escorterez de nouveau les Condors vers le point navigation 1 avant de rentrer à la base.
+new_m04.bik@45.83-47.33 = Compris ?
+new_m04.bik@46.47-47.97 = Tous à vos cockpits.
+
+# New_m05.bik
+new_m05.bik@0.00-2.40 = Tout le monde est assis, alors on peut commencer.
+new_m05.bik@2.80-4.96 = Comme vous le savez, l'Alliance est menacée.
+new_m05.bik@5.28-8.72 = La coalition nous tient et nos réserves diminuent dangereusement.
+new_m05.bik@9.20-13.76 = Compte tenu de cette situation, le commandement a ordonné à plusieurs transporteurs Mamoutt
+new_m05.bik@13.76-17.92 = bloqués derrière les lignes ennemies de se rassembler pour une percée vers le territoire allié.
+new_m05.bik@18.40-23.04 = En raison de la nature de cette mission, vous ne pourrez pas compter sur le soutien du Reliant.
+new_m05.bik@23.75-26.15 = Sa présence a attiré trop l'attention de la coalition.
+new_m05.bik@26.55-28.05 = Vous serez donc seul.
+new_m05.bik@28.15-30.47 = Une fois au rendez-vous au point de navigation trois,
+new_m05.bik@30.79-35.27 = vous vous mettrez en position d'escorte et vous fournirez une couverture jusqu'à nos premières lignes.
+new_m05.bik@35.59-37.51 = Vous serez ensuite relevé à Fort Sherman.
+new_m05.bik@37.75-40.47 = Je suis sûr que vous avez conscience de l'importance de cette mission.
+new_m05.bik@40.71-42.21 = Il va falloir être à la hauteur.
+new_m05.bik@42.47-43.97 = Ok, tous à vos cockpits.
+new_m05.bik@44.23-45.73 = Bonne chance.
+
+# New_m06.bik
+new_m06.bik@0.00-5.36 = Je suis sûr que vous êtes tous conscients de la perte de Brad Callan, l'hyper lors de notre dernière mission.
+new_m06.bik@5.60-9.28 = Son système d'hyperpropulsion a mal fonctionné et son chasseur a été détruit.
+new_m06.bik@10.00-12.24 = Les secours n'ont pas trouvé de module de sauvetage.
+new_m06.bik@12.64-17.76 = C'est désormais Mark Bannister, nom de code Bandit, qui prendra la relève à la tête de l'escadron.
+new_m06.bik@18.32-20.96 = Regardez l'écran et soyez attentifs.
+new_m06.bik@21.90-25.10 = À seize heures, nous avons reçu un appel de détresse provenant
+new_m06.bik@25.10-27.74 = d'un convoi en route vers le centre de commande Triton.
+new_m06.bik@28.62-32.70 = Les rapports sont incomplets, mais nous pensons que le convoi se compose de
+new_m06.bik@32.70-36.94 = plusieurs transports cargo chargés à bloc, mais surtout de l'ANS Ulysses,
+new_m06.bik@37.10-41.02 = un vaisseau civil transportant des militaires de haut rang et des membres du Sénat.
+new_m06.bik@42.76-45.24 = Le convoi a été la cible d'attaques constantes.
+new_m06.bik@45.56-48.60 = Il a perdu sa couverture de chasseurs et a subi de gros dégâts.
+new_m06.bik@49.32-53.16 = Votre premier objectif est de rejoindre l'Ulyss et les vaisseaux transports lourds.
+new_m06.bik@54.04-57.96 = Une fois là-bas, escortez-les jusqu'à Fort Baxter où vous serez relevés.
+new_m06.bik@58.28-61.16 = Les vaisseaux du convoi seront réparés et réapprovisionnés.
+new_m06.bik@61.96-64.60 = Inutile d'insister sur l'importance de cette mission.
+new_m06.bik@65.16-69.00 = Tout le monde doit rester en état d'alerte et prêter attention aux communications en vol.
+new_m06.bik@69.40-70.90 = C'est clair pour tout le monde ?
+new_m06.bik@70.76-72.26 = Ok.
+new_m06.bik@71.48-73.96 = Tous à vos vaisseaux et vérifiez vos objectifs.
+
+# New_m07.bik
+new_m07.bik@0.00-1.50 = Ok, écoutez.
+new_m07.bik@2.19-5.47 = Les rapports de renseignement ont confirmé que le vaisseau russe Rameses
+new_m07.bik@5.71-8.67 = est en route pour un rendez-vous avec un groupe d'assaut de la coalition.
+new_m07.bik@8.99-13.39 = Nous pensons que sa couverture de chasseurs est faible, ce qui le laisse à la merci d'une attaque.
+new_m07.bik@14.27-18.99 = Notre premier objectif sera d'intercepter le Rameses et d'éliminer ses derniers chasseurs.
+new_m07.bik@19.39-23.07 = Puis, nous devrons nous approcher et supprimer ses canons antiaériens.
+new_m07.bik@23.88-29.00 = Une fois les défenses du Ramses neutralisées, l'escadron Gamma pourra commencer à lancer ses torpilles.
+new_m07.bik@29.48-30.98 = Nous devrons agir vite.
+new_m07.bik@30.76-34.04 = Si nous traînons, nous aurons un groupe de combat de la coalition sur le dos.
+new_m07.bik@34.92-38.60 = Si tout se passe bien, nous pourrons ajouter un nouveau trophée à notre tableau de chasse.
+new_m07.bik@38.92-43.08 = Mais attention, suivez bien le plan et n'oubliez pas d'écouter les communications.
+new_m07.bik@43.56-45.06 = Le spectacle va commencer.
+
+# New_m08.bik
+new_m08.bik@0.00-1.50 = Pilote, attention.
+new_m08.bik@1.52-4.48 = Nous avons reçu l'ordre du QG d'aller directement à Fort
+new_m08.bik@4.48-7.44 = Carter pour faire des réparations et nous réapprovisionner.
+new_m08.bik@7.84-12.16 = Compte tenu de notre vitesse de déplacement, nous devrions atteindre notre destination à 22 heures.
+new_m08.bik@12.48-16.40 = Faites attention, car notre route va nous mener vers des zones d'activité de la coalition.
+new_m08.bik@16.80-20.08 = Pour plus de sécurité, vous assurez la protection du Reliant,
+new_m08.bik@20.32-22.48 = juste au cas où nous ferions de mauvaises rencontres.
+new_m08.bik@22.86-25.98 = Nous sommes vulnérables et nous avons besoin de ces réparations.
+new_m08.bik@26.38-28.78 = Nous pourrions nous faire descendre par deux ou trois torpilles.
+new_m08.bik@29.10-31.82 = Alors soyez vigilant, faites bien attention.
+
+# New_m09.bik
+new_m09.bik@0.08-1.58 = Ok, écoutez bien.
+new_m09.bik@2.08-6.40 = Nous avons reçu des rapports indiquant qu'un important détachement de la coalition se dirige vers nous.
+new_m09.bik@6.72-9.44 = Un vaisseau de commandement et des vaisseaux d'escorte l'accompagnent.
+new_m09.bik@10.00-15.12 = Le QG a décidé de nous faire faire équipe avec l'ANS Endeavor et son escadron les Hellcats.
+new_m09.bik@15.60-17.36 = Autant dire que nous sommes bien accompagnés.
+new_m09.bik@17.76-21.84 = Notre objectif principal est d'attaquer le vaisseau de classe deux de la coalition.
+new_m09.bik@22.40-23.90 = Une fois le vaisseau engagé,
+new_m09.bik@24.18-27.70 = Un vaisseau d'abordage des Marines s'en prendra au vaisseau de commandement sur
+new_m09.bik@27.70-31.22 = lequel nous espérons trouver des informations vitales sur les mouvements de l'ennemi.
+new_m09.bik@32.02-35.78 = Le lieutenant-colonel Steiner se joindra à l'escadre d'abordage des Marines.
+new_m09.bik@36.58-40.66 = Sa connaissance des bâtiments et des systèmes ennemis devrait faciliter les opérations.
+new_m09.bik@42.44-43.94 = Vos objectifs sont les suivants.
+new_m09.bik@44.91-49.07 = Le Reliant, l'Andiva et les Hellcats attaqueront le groupe de vaisseaux,
+new_m09.bik@49.55-52.27 = tandis que l'escadron Alpha se placera à l'arrière du convoi
+new_m09.bik@52.59-55.31 = et neutralisera le vaisseau de commandement et son escorte.
+new_m09.bik@56.03-58.27 = La nef d'abordage pourra alors s'y amarrer.
+new_m09.bik@59.07-62.03 = Lorsque les Marines se seront introduits dans le vaisseau de commandement,
+new_m09.bik@62.41-66.89 = Le vaisseau d'abordage se retirera et attendra le signal des Marines pour aller les chercher.
+new_m09.bik@67.37-70.49 = Ensuite, rendez-vous avec le Reliant au point de navigation convenu.
+new_m09.bik@70.81-73.69 = Si tout se passe bien, nous obtiendrons des informations importantes
+new_m09.bik@73.69-76.09 = qui nous aideront à renforcer notre position dans ce secteur.
+new_m09.bik@76.49-80.57 = Je participerai à cette mission et coordonnerai l'attaque de diversion avec les Hellcats.
+
+# New_m10.bik
+new_m10.bik@0.00-1.50 = Allez les gars, on commence.
+new_m10.bik@1.60-6.08 = La capacité de propulsion spatio-temporelle de la coalition lui donne un énorme avantage,
+new_m10.bik@6.32-8.88 = comme l'ont démontré ses attaques le long de notre frontière.
+new_m10.bik@9.44-13.20 = Nous devons la neutraliser rapidement, en attendant de prendre l'avantage une fois
+new_m10.bik@13.20-17.12 = que notre propre technologie de propulsion spatio-temporelle sera opérationnelle.
+new_m10.bik@17.58-22.94 = Les reconnaissances indiquent que l'activité des portes spatio-temporelles est coordonnée à partir de la base
+new_m10.bik@22.94-28.46 = d'observation de la stéthoride de Latov et le premier objectif de notre mission est de détruire cette base.
+new_m10.bik@28.94-31.90 = Les escadrons Alpha et Gamma vont patrouiller trois points
+new_m10.bik@31.90-34.62 = de navigation et trouver la base à l'aide de scanners.
+new_m10.bik@35.10-39.98 = Une fois la base localisée, l'escadron Alpha disposera de trois minutes pour détruire la tour de transmission.
+new_m10.bik@40.36-41.86 = Passez ce délai.
+new_m10.bik@41.16-43.80 = Le brouillage de notre vaisseau de soutien sera inefficace.
+new_m10.bik@44.12-48.52 = Une fois la tour détruite, éliminez les chasseurs et détruisez les tourelles de défense.
+new_m10.bik@48.92-50.60 = Lorsque les tourelles seront neutralisées,
+new_m10.bik@50.92-54.44 = l'escadron Gamma attaquera la base afin de détruire l'antenne parabolique.
+new_m10.bik@55.05-59.61 = Votre objectif final est de localiser et de détruire une bouche d'aération à la surface de l'astéroïde,
+new_m10.bik@59.85-62.49 = puis de lancer l'un de vos missiles Jackhammer dans le puits.
+new_m10.bik@62.73-66.09 = Ceci devrait entraîner une réaction en chaîne à l'intérieur du bunker de l'astéroïde.
+new_m10.bik@66.41-70.33 = Une fois tous les objectifs de la mission atteints, revenez vers le Reliant par Fort Sherman.
+new_m10.bik@70.57-72.41 = Cette mission est primordiale.
+
+# New_m11.bik
+new_m11.bik@0.00-2.32 = Ok, installez-vous et écoutez bien.
+new_m11.bik@3.04-6.24 = Les renseignements militaires viennent de recevoir des rapports indiquant que
+new_m11.bik@6.24-10.24 = la coalition a presque terminé la construction d'un nouveau vaisseau, le Kzhar.
+new_m11.bik@10.80-14.64 = Par ses performances, ce vaisseau va surclasser tous les vaisseaux de la flotte de l'Alliance.
+new_m11.bik@15.00-18.36 = De plus, nous avons été informés que la coalition dispose
+new_m11.bik@18.36-21.72 = maintenant d'un nouveau système de propulsion spatio-temporel qui,
+new_m11.bik@21.80-25.48 = utilisé avec le Kzhar, pourrait avoir des conséquences terribles pour l'Alliance.
+new_m11.bik@26.12-31.24 = Grâce aux données que nous avons soustraites à l'ennemi, notre division technique a créé un prototype de
+new_m11.bik@31.24-34.44 = système spatio-temporel capable de créer un passage
+new_m11.bik@34.44-37.24 = spatio-temporel assez grand pour qu'un chasseur s'y glisse.
+new_m11.bik@37.71-39.79 = Idéal pour des opérations d'infiltration.
+new_m11.bik@40.59-43.47 = Ce système requiert quinze secondes pour se charger avant de tirer.
+new_m11.bik@44.19-49.23 = Comme ce système est encore instable, utilisez-le en suivant strictement les instructions d'emploi.
+new_m11.bik@50.03-52.03 = Lorsque vous aurez atteint le chantier de construction,
+new_m11.bik@52.35-55.87 = votre premier objectif sera d'ouvrir une brèche dans les tourelles de défense orbitales.
+new_m11.bik@56.43-60.67 = L'objectif suivant sera d'attaquer tous les chasseurs de la coalition à proximité.
+new_m11.bik@60.91-64.35 = Une fois les chasseurs neutralisés, attaquez les tourelles de défense du chantier.
+new_m11.bik@64.75-67.47 = Une fois les chasseurs et les tourelles de défense neutralisés,
+new_m11.bik@67.87-70.67 = l'escadron Gamma torpillera la coque principale du Xar,
+new_m11.bik@70.99-75.55 = tandis que le vaisseau de désignation de cible repérera les deux générateurs principaux du vaisseau.
+new_m11.bik@76.19-79.47 = Une fois les réacteurs localisés, lancez vos missiles Jackhammer.
+new_m11.bik@79.79-81.29 = Évacuez la zone.
+new_m11.bik@81.23-85.47 = Comme vous l'avez sûrement compris, cette mission est absolument vitale.
+new_m11.bik@85.95-87.45 = Vous ne serez donc pas seul.
+new_m11.bik@87.95-90.51 = Un contingent de vampires va vous escorter.
+new_m11.bik@91.15-96.27 = Compte tenu de son expérience, le chef d'escadron Klaus Steiner sera à la tête de la mission.
+new_m11.bik@96.51-98.01 = Donc obéissez-lui.
+new_m11.bik@98.83-100.33 = C'est clair pour tout le monde.
+
+# New_m14.bik
+new_m14.bik@0.00-1.84 = On dirait que nous avons été rebaptisés.
+new_m14.bik@2.32-4.40 = Félicitations, les Tigres.
+new_m14.bik@4.80-8.64 = Il semble que les recrues dont j'ai hérité il y a quelques mois ont gagné leur galon.
+new_m14.bik@9.12-10.62 = Continuez comme ça.
+new_m14.bik@10.40-11.90 = Bon, au travail.
+new_m14.bik@12.48-15.52 = La division technique nous a informé qu'elle était sur le point
+new_m14.bik@15.52-19.04 = de rendre notre système de porte spatio-temporel opérationnel.
+new_m14.bik@19.52-22.72 = Cependant, le manque de carburant retarde le projet.
+new_m14.bik@23.36-24.86 = Heureusement.
+new_m14.bik@24.27-28.43 = Les renseignements militaires ont identifié une base d'exploitation minière de
+new_m14.bik@28.43-33.07 = la coalition produisant du carburant pour leur propre système spatio-temporel.
+new_m14.bik@33.55-37.63 = Notre mission est d'y prendre du carburant et de détruire les installations.
+new_m14.bik@38.19-43.71 = Vous, les Tigres, vous devrez soutenir l'escadron japonais d'Erinins basé sur l'ANS Yamato.
+new_m14.bik@44.11-46.43 = Les Ronins sont un escadron de première classe.
+new_m14.bik@46.95-49.03 = Il y aura également un détachement de Reapers.
+new_m14.bik@49.27-51.59 = Leur tâche sera de récupérer le carburant.
+new_m14.bik@52.31-56.23 = Au décollage, rejoignez les Reapers et allez au point de navigation un,
+new_m14.bik@56.71-58.47 = où vous aurez rendez-vous avec les Ronins.
+new_m14.bik@58.95-61.51 = Vous devrez alors tenir la position avec les Reapers,
+new_m14.bik@61.83-66.47 = tandis que les Ronins mèneront une attaque de diversion pour que les chasseurs de la base ennemie s'éloignent.
+new_m14.bik@67.02-69.26 = À leur signal, les Rippers et vous avancerez.
+new_m14.bik@69.82-73.26 = Votre premier objectif est de neutraliser les tourelles de défense de la base.
+new_m14.bik@73.58-77.42 = Votre second objectif est de faire sauter la porte du hangar de dépôt de la base.
+new_m14.bik@77.98-80.70 = Vous escorterez ensuite les Rippers à l'intérieur de la base.
+new_m14.bik@81.10-83.42 = Une fois à l'intérieur, les Rippers videront une partie
+new_m14.bik@83.42-85.90 = des conteneurs de carburant avant de s'éloigner rapidement.
+new_m14.bik@86.51-89.31 = Vous tirerez ensuite sur le carburant restant avec vos lasers.
+new_m14.bik@89.63-94.91 = Ceci déclenchera une fusion, laquelle créera à son tour une réaction chaîne dans le dépôt.
+new_m14.bik@95.47-97.95 = Je vous conseille d'être loin de là lors de l'explosion.
+new_m14.bik@98.51-101.87 = Escortez les reapers jusqu'à Fort Sherman et retournez au Reliant.
+new_m14.bik@102.67-105.95 = Nous avons un nouveau nom, Tigres, faisons-lui honneur.
+
+# New_m15.bik
+new_m15.bik@0.00-1.92 = Ok tout le monde, faites attention.
+new_m15.bik@2.56-4.06 = Cela pourrait vous intéresser.
+new_m15.bik@5.21-7.93 = Nos voies de ravitaillement vers le front ont récemment été attaquées
+new_m15.bik@7.93-11.53 = par certains de vos anciens amis, le colonel McGann et compagnie.
+new_m15.bik@12.17-14.65 = Le haut commandement souhaite que nous les éliminions.
+new_m15.bik@14.97-16.47 = On ne va pas le décevoir.
+new_m15.bik@17.05-19.69 = Nous avons une grosse cargaison d'armes qui se dirige vers le
+new_m15.bik@19.69-23.37 = front et nous avons fait en sorte que l'information soit divulguée.
+new_m15.bik@24.01-27.93 = Avec un peu de chance, McGann et ses amis interviendront pour dérober la cargaison.
+new_m15.bik@28.75-32.99 = L'escorte de chasseurs du convoi a pour instruction de tirer quelques salves et de ficher le camp.
+new_m15.bik@33.55-36.19 = C'est à ce moment-là que les Tigres interviennent.
+new_m15.bik@36.83-40.59 = Votre mission consiste à suivre McGann et la cargaison jusqu'à leur base,
+new_m15.bik@40.99-44.75 = puis à ce moment-là et à ce moment-là seulement d'attaquer.
+new_m15.bik@45.39-48.91 = Anéantir les chasseurs de McGann et l'escadron Gamma fera le reste.
+new_m15.bik@49.39-50.89 = Tout le monde a compris ?
+
+# New_m16.bik
+new_m16.bik@0.00-1.50 = Ok, faites attention.
+new_m16.bik@1.52-6.72 = Nos espions ont localisé le centre des opérations des portes spatio-temporelles de la coalition.
+new_m16.bik@7.12-12.00 = Les installations que vous voyez à l'écran contrôlent les opérations des portes dans tout le secteur et
+new_m16.bik@12.00-14.56 = contiennent la majorité du carburant de la coalition
+new_m16.bik@14.88-17.44 = nécessaire aux portes spatio-temporelles de tout le système.
+new_m16.bik@18.00-21.68 = La porte spatio-temporelle avancée que vous voyez sert également
+new_m16.bik@21.68-24.72 = de centre névralgique pour de nombreux mouvements de vaisseaux.
+new_m16.bik@25.26-31.02 = La perte de cette base gênerait sérieusement la capacité de la coalition à déplacer ses vaisseaux rapidement.
+new_m16.bik@31.50-35.50 = Voici le plan : les Tigres et l'escadron Gamma se rendront en
+new_m16.bik@35.50-39.26 = propulsion spatio-temporelle à un point désigné près des installations.
+new_m16.bik@39.66-42.86 = Le premier objectif des Tigres est d'éliminer les tourelles sentinelles
+new_m16.bik@42.94-45.26 = et les chasseurs ennemis qu'ils trouveront dans le périmètre.
+new_m16.bik@45.66-47.16 = Les rapports sont incomplets.
+new_m16.bik@47.21-51.05 = Mais vous rencontrerez sans doute quelques vaisseaux de première ligne près de la base.
+new_m16.bik@51.53-55.21 = Comme toujours, nous vous tiendrons au courant des nouveaux objectifs au fur et à mesure.
+new_m16.bik@55.61-59.61 = Une fois les défenses écrasées, l'escadron Gamma commencera son attaque et lancera ses
+new_m16.bik@59.61-63.13 = torpilles sur les installations, puis retournera au rendez-vous avec l'Alliance Reliant.
+new_m16.bik@63.72-67.72 = Les Tigres finiront le travail en détruisant la porte spatio-temporelle.
+new_m16.bik@68.20-72.76 = Ces quatre réacteurs doivent tous être détruits pour que la destruction soit complète.
+new_m16.bik@73.24-75.48 = Puis les Tigres reviendront vers le Reliant.
+new_m16.bik@75.96-79.08 = Si on y arrive, ce sera un coup dur terrible pour la coalition.
+
+# New_m18.bik
+new_m18.bik@0.00-1.76 = Ok, installez-vous et écoutez.
+new_m18.bik@2.56-5.52 = Depuis deux jours, nos scanners longue portée signalent des
+new_m18.bik@5.52-8.48 = traînées ioniques laissées par la coalition dans ce secteur.
+new_m18.bik@9.36-13.12 = Le capitaine Foster veut un quadrillage complet de ces quatre points de navigation.
+new_m18.bik@13.60-17.76 = Voyez ce que vous pouvez faire et si vous trouvez quoi que ce soit, avertissez le Reliant.
+new_m18.bik@18.32-19.82 = Nous nous en occuperons.
+
+# New_m19.bik
+new_m19.bik@0.00-4.24 = La mort du capitaine Foster a été durement ressentie dans toute l'Alliance,
+new_m19.bik@4.72-6.96 = mais nous ferons en sorte qu'il ne soit pas mort pour rien.
+new_m19.bik@9.77-14.89 = Pour la première fois dans cette guerre, les choses peuvent basculer et la coalition le sait.
+new_m19.bik@16.01-19.77 = Pour assurer notre avantage, nous allons contre-attaquer immédiatement.
+new_m19.bik@21.58-27.50 = Le Yamato avec les Ronins et les Tigres va attaquer le CS Morzov pendant que le Bremen et
+new_m19.bik@27.50-33.26 = l'escadron des Vampires s'occupant du CS Pukov, vaisseau mère de la tristement célèbre Garde Noire.
+new_m19.bik@34.60-36.76 = Vous connaissez la marche à suivre pour ces missions.
+new_m19.bik@37.32-40.36 = D'abord, s'occuper des chasseurs du Morzov, puis des Tourrels.
+new_m19.bik@41.08-44.44 = L'escadron Gamma attendra d'avoir le feu vert pour engager le combat.
+new_m19.bik@45.93-48.57 = Nos deux cibles sont à faible distance l'une de l'autre.
+new_m19.bik@48.97-52.09 = Préparez-vous à porter assistance à l'autre groupe si nécessaire.
+new_m19.bik@53.48-54.98 = Soyez prêts, les gars.
+new_m19.bik@55.69-57.69 = Cette mission est dédiée à Foster.
+
+# New_m20.bik
+new_m20.bik@0.00-1.50 = Ok les Tigres, écoutez bien.
+new_m20.bik@2.24-4.24 = Nous allons lancer notre attaque pour libérer Titan.
+new_m20.bik@4.72-7.44 = Si nous réussissons, nous récupérerons un centre important de
+new_m20.bik@7.44-10.64 = production et de ressources qui subviendra aux besoins de notre flotte.
+new_m20.bik@11.44-13.68 = Nous disposons d'un avantage car nos renseignements
+new_m20.bik@13.68-16.64 = militaires ont enfin décodé le code de communication Nexus,
+new_m20.bik@17.04-20.32 = nous donnant ainsi de précieuses informations sur les mouvements de la coalition.
+new_m20.bik@20.80-24.56 = Celles-ci comprennent l'arrivée imminente d'un amiral de haut rang au front de la coalition.
+new_m20.bik@25.23-31.15 = Il s'agit d'une opportunité que nous ne pouvons pas manquer, surtout après la perte des vampires et de Foster.
+new_m20.bik@32.33-34.25 = Nous suivons actuellement la flottille de l'amiral.
+new_m20.bik@34.57-38.09 = Elle se compose de chasseurs d'escorte, de canonniers et du vaisseau
+new_m20.bik@38.09-41.45 = de commandement Berijev, dans lequel se trouve probablement l'amiral.
+new_m20.bik@42.54-46.70 = Les escadrons des Ronins et des Tigres vont se déployer pour les intercepter et attaquer ce groupe.
+new_m20.bik@47.34-49.74 = Il nous faut l'amiral vivant pour plusieurs raisons.
+new_m20.bik@50.22-53.26 = Alors ne détruisez sous aucun prétexte le vaisseau de commandement.
+new_m20.bik@53.82-56.86 = Éliminez uniquement son escorte et ramenez-le vers le Yamato.
+new_m20.bik@57.93-59.43 = Tout le monde a compris.
+new_m20.bik@59.61-61.11 = Bonne chance les Tigres.
+
+# New_m21.bik
+new_m21.bik@0.00-1.50 = Attention pilote.
+new_m21.bik@2.09-5.13 = L'amiral que nous avons capturé est Kulov lui-même,
+new_m21.bik@5.45-8.73 = l'instigateur de la destruction des flottes françaises et italiennes.
+new_m21.bik@10.60-13.80 = Lors de son interrogatoire, il a révélé les détails concernant
+new_m21.bik@13.88-17.24 = un nouveau méga canon que la coalition va installer près de Titan.
+new_m21.bik@17.96-21.64 = Cette arme a la capacité de détruire un vaisseau de première ligne en un seul coup.
+new_m21.bik@22.28-26.84 = Nous devons nous employer à anéantir cette menace avant que le canon ne soit opérationnel.
+new_m21.bik@27.85-29.93 = Nous avons peu de temps pour détruire ce méga canon,
+new_m21.bik@30.25-34.09 = puisque la seconde flotte de la coalition se dirige apparemment vertigemment pour le renforcer.
+new_m21.bik@35.21-39.29 = Le Yamato et le Victorious sont maintenant équipés d'un système de propulsion
+new_m21.bik@39.29-43.93 = spatio-temporel interne qui va nous permettre de nous mettre directement en position
+new_m21.bik@43.93-47.77 = près de la plateforme de tir et de lancer nos escadrons contre les chasseurs ennemis.
+new_m21.bik@48.49-50.57 = Une fois les chasseurs détruits et la zone dégagée,
+new_m21.bik@50.81-54.73 = les porte-vaisseaux prendront position et lanceront leurs torpilles sur la plateforme.
+new_m21.bik@55.91-58.07 = C'est par la force que nous l'emporterons, les Tigres.
+
+# New_m23.bik
+new_m23.bik@0.00-2.08 = Ok, installez-vous et écoutez bien.
+new_m23.bik@2.48-4.32 = Nous venons de recevoir de bonnes nouvelles.
+new_m23.bik@4.56-8.40 = Il semble que Klaus Steiner, que nous pensions mort au combat, est en vie.
+new_m23.bik@8.80-11.28 = Il se trouve retenu sur un vaisseau prison de la coalition,
+new_m23.bik@11.52-14.08 = le Saladin, qui est actuellement en route pour Europe.
+new_m23.bik@14.56-16.48 = Nous allons faire en sorte qu'il n'y parvienne pas.
+new_m23.bik@17.04-20.32 = Le haut commandement veut les meilleurs pour ce boulot et il nous a choisis.
+new_m23.bik@20.69-22.77 = Avec les nouveaux prototypes de chasseurs furtifs,
+new_m23.bik@23.01-27.73 = nous allons essayer de sauver Steiner ainsi que tous les autres prisonniers de guerre se trouvant à bord.
+new_m23.bik@28.13-30.61 = Les Tigres s'occuperont de l'escorte de chasseurs du Saladin,
+new_m23.bik@30.77-33.89 = les Scorpions ainsi que des tourelles de défense du vaisseau prison.
+new_m23.bik@34.37-37.57 = Il faudra ensuite immobiliser le Saladin en détruisant ses moteurs,
+new_m23.bik@37.81-41.09 = puis l'empêcher de tourner en s'attaquant à son générateur de gravité.
+new_m23.bik@41.48-44.36 = Une fois ces objectifs atteints, les vaisseaux d'abordage avec
+new_m23.bik@44.44-47.88 = des unités spéciales évacueront Steiner et les autres prisonniers.
+new_m23.bik@48.20-52.12 = Le dernier objectif des Tigres sera d'escorter les vaisseaux d'abordage jusqu'à Fort Bear.
+new_m23.bik@52.52-54.36 = Je compte sur vous pour que tout se passe comme prévu.
+new_m23.bik@54.68-56.18 = Préparez vos chasseurs, les.
+
+# New_m24.bik
+new_m24.bik@0.00-1.50 = Du calme, les gars.
+new_m24.bik@1.36-5.12 = Grâce aux récents succès alliés, la ligne de front de la coalition se fragmente.
+new_m24.bik@5.60-10.56 = Nous devons saisir cette opportunité et frapper un grand coup avant que les troupes ne se regroupent.
+new_m24.bik@10.96-14.56 = Un convoi a été détecté alors qu'il essayait d'entrer dans l'espace de la coalition.
+new_m24.bik@14.80-18.48 = Le commandement veut que nous l'empêchions de se regrouper avec d'autres vaisseaux ennemis.
+new_m24.bik@19.05-23.13 = Le convoi se compose d'un porte-voisseau de seconde classe le CS Ufelsky,
+new_m24.bik@23.45-25.05 = de transporteurs de troupes Scarabée,
+new_m24.bik@25.29-29.29 = du vaisseau de commandement Berichef et enfin d'une escorte de chasseurs lourds.
+new_m24.bik@29.69-31.19 = Procédure habituelle les gars.
+new_m24.bik@31.05-34.41 = Les Tigres passent devant pour affaiblir les chasseurs et les défenses des vaisseaux,
+new_m24.bik@34.73-37.37 = puis l'escadron Gamma termine le boulot avec des torpilles.
+new_m24.bik@37.85-40.25 = Une fois le convoi détruit, vous rentrez au Yamato.
+new_m24.bik@40.87-44.71 = J'aurais voulu inclure les Ronins dans cette mission, mais ils escorteront l'amiral
+new_m24.bik@44.71-48.15 = Kulov vers le centre de commandement allié et nous pourrons donc pas se joindre à nous.
+new_m24.bik@48.95-50.45 = Bonne chance, pilote.
+
+# New_m25.bik
+new_m25.bik@0.00-2.88 = La perte des Ronins a été durement ressentie par nous tous.
+new_m25.bik@3.60-6.16 = Les renseignements militaires pensent que la Garde Noire est impliquée.
+new_m25.bik@6.48-8.16 = Maintenant, à nous d'égaliser le score.
+new_m25.bik@8.64-11.92 = Sur Titan, les forces alliées commencent à prendre l'avantage et
+new_m25.bik@11.92-14.64 = le commandement m'assure que la lune sera sécurisée cette semaine.
+new_m25.bik@15.12-18.72 = Cependant, il est impératif d'empêcher la coalition de renforcer son
+new_m25.bik@18.72-21.92 = infanterie sur Titan avec la seconde flotte qui se prépare à débarquer.
+new_m25.bik@22.63-25.51 = Le commandement a mis sur pied un plan qui, s'il marche,
+new_m25.bik@25.83-29.03 = va détruire la seconde flotte, donnant le contrôle de Titan à nos troupes.
+new_m25.bik@29.91-33.19 = Vous allez voler dans les bombardiers-torpilleurs Kamov que nous avons capturés à
+new_m25.bik@33.19-37.43 = l'ennemi et vous faire passer pour un escadron de la coalition de retour de mission.
+new_m25.bik@37.83-41.27 = Vous vous dirigerez vers le vaisseau-miral de la flotte de la coalition, le CS Varyag.
+new_m25.bik@41.43-44.31 = Lors de votre approche, on vous demandera les codes d'accès qui
+new_m25.bik@44.31-47.11 = sont déjà chargés dans le système de communication de vos appareils.
+new_m25.bik@47.66-50.78 = Nous devons remercier les renseignements militaires pour les données qu'ils nous ont fournies.
+new_m25.bik@51.18-53.26 = Ils nous ont assuré que les codes étaient corrects.
+new_m25.bik@53.74-57.50 = Une fois les codes acceptés, vous entrerez dans le périmètre de la flotte ennemie.
+new_m25.bik@58.14-61.98 = Déplacez-vous vers les vaisseaux d'escorte et dirigez-vous vers le CS Varyag.
+new_m25.bik@62.62-66.54 = Lorsque vous serez suffisamment près, lancez vos torpilles vers le Varyag.
+new_m25.bik@66.86-70.54 = De près et sans défense, il devrait constituer une cible facile.
+new_m25.bik@71.75-73.59 = Une fois que vous aurez détruit le Varyag,
+new_m25.bik@73.99-78.07 = les vaisseaux Endeavor et Mitchell viendront vous soutenir, suivi du Yamato.
+new_m25.bik@78.71-83.35 = Des vaisseaux de ravitaillement seront disponibles pour vous réarmer en torpille pour d'autres attaques.
+new_m25.bik@84.15-86.07 = Restez calme pendant l'approche, les Tigres.
+new_m25.bik@86.47-88.23 = Ces codes ne nous ont jamais trahis.
+new_m25.bik@88.95-92.15 = Si tout se passe comme prévu, on se retrouve sur le Yamato.
+new_m25.bik@92.95-96.15 = Nous repartirons de là au combat sur nos propres chasseurs.
+new_m25.bik@96.97-100.25 = Sélectionnez votre chasseur dans la zone de chargement avant le décollage.
+new_m25.bik@100.81-103.61 = Ce sera une bataille importante, donc faites attention.
+new_m25.bik@103.93-105.77 = Il risque d'y avoir beaucoup de monde dans le coin.
+
+# New_m26.bik
+new_m26.bik@0.00-1.50 = Ok, allons-y les gars.
+new_m26.bik@1.84-6.40 = Nous avons subi des dommages et nos réserves sont faibles, mais la coalition va nous venir en aide.
+new_m26.bik@6.88-10.72 = Le capitaine Mukai a mis au point un plan pour attaquer un dépôt de ravitaillement, le Kronstadt.
+new_m26.bik@12.43-14.51 = Les Tigres vont s'occuper des satellites d'alerte.
+new_m26.bik@14.67-19.15 = Puis, objectif suivant, ils détruiront la tour de communication longue portée du Kronstadt.
+new_m26.bik@20.55-24.55 = Vous aurez deux minutes avant qu'ils ne décodent notre signal de brouillage.
+new_m26.bik@25.27-29.03 = Une fois la tour détruite, occupez-vous du contingent de chasseurs du Kronstadt.
+new_m26.bik@29.67-32.31 = Les chasseurs éliminés, détruisez les tourelles.
+new_m26.bik@33.27-35.19 = Lorsque le Kronstadt n'aura plus de défense,
+new_m26.bik@35.43-39.75 = nos Reapers et les vaisseaux cargo légers pourront y aller et prendre les stocks de réserve.
+new_m26.bik@40.33-43.93 = Comme vous vous en doutez, ce transfert exposera les vaisseaux cargo à des attaques.
+new_m26.bik@44.25-47.45 = C'est pourquoi nous leur fournirons une couverture en cas de mauvaises rencontres.
+new_m26.bik@48.62-51.98 = Une fois les cargos en sécurité, l'escadron Gamma détruira le Kronstadt.
+new_m26.bik@53.29-58.25 = Le dernier objectif sera d'escorter les vaisseaux cargo jusqu'à Fort Bear avant de retrouver le Yamato.
+new_m26.bik@60.68-62.18 = Ok, c'est tout.
+
+# New_m27.bik
+new_m27.bik@0.00-1.50 = Ok, écoutez-moi.
+new_m27.bik@1.04-2.72 = Ceci est un briefing d'urgence.
+new_m27.bik@2.96-7.12 = Nous sommes à peu près à douze clics du CS Pukov, vaisseau miral de la Garde Noire.
+new_m27.bik@7.36-9.84 = Le commandement veut que nous l'éliminions avant l'attaque finale du
+new_m27.bik@9.84-13.12 = centre de commandement d'avant-poste de la coalition autour de Jupiter.
+new_m27.bik@14.15-19.11 = Je sais que beaucoup d'entre vous ont des comptes à régler avec la Garde Noire, mais restez calmes.
+new_m27.bik@19.27-20.79 = Ces types sont dangereux.
+new_m27.bik@21.19-24.15 = Votre premier objectif est d'éliminer la majorité de la Garde
+new_m27.bik@24.15-27.03 = Noire pour mieux exposer les tourelles du Pukov à notre attaque.
+new_m27.bik@27.51-30.87 = Une fois que le Pukov aura perdu ses défenses, le Yamato attaquera.
+new_m27.bik@31.27-35.43 = Vous fournirez alors une couverture au Yamato contre les attaques de chasseurs ou de bombardiers.
+new_m27.bik@37.03-40.79 = Les Tigres, vous allez avoir Klaus Steiner avec vous aujourd'hui.
+new_m27.bik@41.27-43.91 = C'est lui-même qui a demandé à voler avec vous pour cette mission.
+new_m27.bik@44.55-49.35 = Nous savons tous ce qui est arrivé à son unité et il sait combien vous en voulez à la Garde Noire.
+new_m27.bik@50.81-52.31 = Ça va être une bataille terrible.
+new_m27.bik@53.13-54.63 = Alors faites bien attention.
+new_m27.bik@55.21-56.81 = Je volerai avec vous pour cette mission.
+new_m27.bik@57.37-58.87 = Jouons la serrée.
+new_m27.bik@59.35-60.95 = Choisissez vos armes et allons-y.
+
+# New_m28.bik
+new_m28.bik@0.00-4.40 = Le moment est enfin venu d'attaquer la station de l'avant-poste de commandement de la coalition.
+new_m28.bik@5.12-9.68 = Les renseignements militaires ont découvert que la station de commandement est équipée d'une arme ionique,
+new_m28.bik@9.92-12.64 = la même que celle qui a détruit il y a quelques mois le Victorious.
+new_m28.bik@13.12-16.48 = Une attaque directe du Yamato serait un véritable suicide.
+new_m28.bik@18.06-21.74 = Nous pensons également que l'amiral Kulov et Ivan Petrov se
+new_m28.bik@21.74-24.86 = trouvent sur la base avec les survivants de la Garde noire.
+new_m28.bik@25.26-29.34 = Si nous les capturons, la coalition en subira les conséquences dans tout le secteur.
+new_m28.bik@29.98-31.82 = L'attaque va être lancée sur deux fronts.
+new_m28.bik@32.36-36.04 = Les Tigres et l'escadron Gamma décolleront du Yamato et ils seront
+new_m28.bik@36.04-39.88 = rejoints par les pirates grâce au système de propulsion spatio-temporel.
+new_m28.bik@40.12-43.72 = Les deux escadrons pourront s'approcher assez près de la station et lancer l'attaque.
+new_m28.bik@44.60-47.40 = Le premier objectif des Tigres est de détruire les chasseurs
+new_m28.bik@47.40-50.52 = de défense de la station pendant que les pirates les couvriront.
+new_m28.bik@51.07-54.83 = Une fois les défenses de la base réduites à néant, l'escadron Gamma attaquera la base
+new_m28.bik@54.99-59.15 = et détruira le générateur de gravité de la station, désactivant ainsi l'arme ionique.
+new_m28.bik@59.55-63.47 = Le Yamato et l'Intrépide engageront le combat à leur tour et finiront le travail.
+new_m28.bik@64.27-65.77 = Je viens avec vous pour cette mission.
+new_m28.bik@66.19-69.71 = Le capitaine ne sera peut-être pas content, mais nous aurons besoin de tous les vaisseaux.
+new_m28.bik@71.37-73.29 = Il s'agit peut-être du tournant de la guerre.
+new_m28.bik@74.17-75.67 = L'Alliance compte sur vous.
+new_m28.bik@76.41-77.91 = Préparez vos vaisseaux.
+
+# New_medal_of_honour.bik
+new_medal_of_honour.bik@9.26-10.76 = Pilote.
+new_medal_of_honour.bik@11.00-12.50 = Gardevou.
+new_medal_of_honour.bik@13.77-17.29 = Vos récents exploits ont été remarqués par le haut commandement.
+new_medal_of_honour.bik@18.41-22.57 = Vous avez servi ce vaisseau et la quarante cinquième avec courage.
+new_medal_of_honour.bik@23.93-25.43 = Bien joué, pilote.
+new_medal_of_honour.bik@26.35-27.85 = Commandant Enriquez.
+new_medal_of_honour.bik@28.30-33.34 = Pour votre héroïsme sur le champ de bataille, je vous remets la médaille d'honneur de l'Alliance.
+new_medal_of_honour.bik@36.30-37.80 = Félicitations, pilote.
+
+# New_navy_cross.bik
+new_navy_cross.bik@9.29-10.79 = Pilote.
+new_navy_cross.bik@10.97-12.47 = Gardevou.
+new_navy_cross.bik@13.67-17.19 = Vos récents exploits ont été remarqués par le haut commandement.
+new_navy_cross.bik@18.28-22.60 = Vous avez servi ce vaisseau et la quarante cinquième avec courage.
+new_navy_cross.bik@23.90-25.40 = Bien joué, pilote.
+new_navy_cross.bik@26.25-27.75 = Commandant Enriquez.
+new_navy_cross.bik@29.13-33.13 = Pour votre bravoure au combat, j'ai l'honneur de vous remettre la croix navale.
+new_navy_cross.bik@36.46-37.96 = Beau travail, pilote.
+
+# New_rel_exec.bik
+new_rel_exec.bik@4.84-7.00 = Après une longue réflexion du conseil militaire,
+new_rel_exec.bik@7.88-13.00 = la peine de mort a été prononcée selon l'article 209 du code militaire de l'Alliance.
+new_rel_exec.bik@13.56-16.84 = La sentence sera exécutée immédiatement, sergent.
+new_rel_exec.bik@25.35-26.85 = Plus longtemps d'exécution.
+new_rel_exec.bik@27.03-28.53 = Préparez les armes.
+new_rel_exec.bik@30.49-31.99 = En joue !
+new_rel_exec.bik@33.31-34.81 = Vaisseaux
+new_rel_exec.bik@35.13-36.63 = Ah.
+
+# New_Reliant_transfer.bik
+new_reliant_transfer.bik@9.31-12.03 = Je suppose que vous savez pourquoi vous êtes ici, pilote.
+new_reliant_transfer.bik@13.42-18.94 = Cela m'attriste de vous dire que vos actions ont jeté le déshonneur sur ce vaisseau et sur vos camarades.
+new_reliant_transfer.bik@19.34-21.42 = Je ne tolérerai pas ce comportement.
+new_reliant_transfer.bik@22.44-25.64 = À partir de cet instant, vous n'êtes plus habilité à combattre.
+new_reliant_transfer.bik@26.12-29.16 = Une navette est prête à vous transperer vers d'autres affectations.
+new_reliant_transfer.bik@29.48-30.98 = Rampez.
+
+# New_silver.bik
+new_silver.bik@8.46-9.96 = Rapô.
+new_silver.bik@10.65-12.49 = Ravi de vous voir ici, pilote.
+new_silver.bik@13.71-17.31 = Vos faits d'armes ont été portés à mon attention par le commandant Enriquez,
+new_silver.bik@17.31-23.07 = et je suis heureux de vous informer que le commandement a jugé bon de vous remettre cette récompense
+new_silver.bik@23.07-29.63 = pour vos actions au combat, pour votre heroïsme au combat, je vous remets la croix d'argent.
+new_silver.bik@30.95-32.45 = Bon travail.
+
+# New_valour.bik
+new_valour.bik@8.39-9.89 = Rapô.
+new_valour.bik@10.78-12.62 = Ravi de vous voir ici, pilote.
+new_valour.bik@13.83-17.43 = Vos faits d'armes ont été portés à mon attention par le commandant Enriquez,
+new_valour.bik@18.39-21.27 = et je suis heureux de vous informer que le commandement a jugé
+new_valour.bik@21.27-25.03 = bon de vous remettre cette récompense pour vos actions au combat.
+new_valour.bik@25.59-30.23 = Pour bravoure face à l'ennemi, je vous remets la médaille du courage.
+new_valour.bik@31.37-33.77 = Rompit et bien joué pilote.
+
+# New_y_exec.bik
+new_y_exec.bik@1.91-8.15 = Selon l'article 209 du code militaire, le conseil vous a déclaré coupable des faits qui vous sont reprochés.
+new_y_exec.bik@8.39-10.47 = La peine prévue est la mort par fusillade.
+new_y_exec.bik@10.95-12.45 = Cette sentence est immédiate.
+new_y_exec.bik@13.43-14.93 = Sergent, c'est à vous.
+new_y_exec.bik@20.23-21.73 = Proton de section.
+new_y_exec.bik@22.14-23.64 = Papa, hier.
+new_y_exec.bik@25.34-26.84 = Bonjour.
+new_y_exec.bik@28.33-29.83 = Whoa.
+
+# R_h_ta.bik
+r_h_ta.bik@0.27-1.77 = Tous les pilotes à leur poste.
+r_h_ta.bik@2.43-3.93 = Des vaisseaux ennemis sont en approche.
+r_h_ta.bik@4.83-6.99 = Décollage de tous les chasseurs.
+
+# R_h_takeoff.bik
+r_h_takeoff.bik@0.65-2.15 = À tous les pilotes.
+r_h_takeoff.bik@3.31-4.81 = Réparez-vous sur l'ancienne armée.
+
+# R_h_tb.bik
+r_h_tb.bik@0.33-4.49 = À tous les pilotes, rendez-vous dans l'aire de lancement pour le décollage.
+
+# R_h_tc.bik
+r_h_tc.bik@1.00-2.50 = Équipement seul.
+r_h_tc.bik@1.48-3.24 = Dégagez la tour de décollage.
+
+# thread_zoom.bik
+thread_zoom.bik@0.39-3.43 = Personnel de service, rendez-vous sur l'aire d'atterrissage.
+thread_zoom.bik@4.55-6.05 = Voici les équipages.
+thread_zoom.bik@5.03-6.53 = Voici les.
+
+# y_h_ta.bik
+y_h_ta.bik@0.14-2.30 = À tous les pilotes, combat repoussé.
+y_h_ta.bik@2.30-4.86 = Préparez-vous à décoller.
+
+# y_h_tb.bik
+y_h_tb.bik@0.17-5.13 = équipe Prissol, dégagez la zone de décollage.
+
+# y_hang.bik
+y_hang.bik@0.24-1.74 = Oui, il m'avait dans ses yeux.
+y_hang.bik@5.47-8.91 = All Tiger pilots, report to bunk quarters for debriefing.
+
+# 0005.box
+0005.box@0.00-3.20 = Ici Heidi Moore pour le bulletin d'information de ACN.
+0005.box@4.08-7.20 = Depuis que le haut commandement de l'Alliance a envoyé des ordres enjoignant à la
+0005.box@7.20-11.52 = flotte de se regrouper autour de Neptune, un flot ininterrompu de survivants arrive
+0005.box@11.52-15.44 = de nos anciennes colonies et bases orbitales aux quatre coins du système solaire.
+0005.box@16.08-19.28 = Ces héros, qui n'ont souvent trouvé asile qu'au péril de leur vie,
+0005.box@19.60-24.24 = nous ont rapporté de nombreux témoignages oculaires des événements intervenus sur nos anciennes colonies.
+0005.box@24.92-29.88 = Des rapports montrent que les soldats capturés et les civils ont été emprisonnés ou sommairement exécutés.
+0005.box@30.20-33.64 = D'autres rapports indiquent que les civils ont été rassemblés dans des camps de détention
+0005.box@33.96-37.72 = où ils sont forcés de travailler sans qu'on leur donne suffisamment à boire et à manger.
+0005.box@38.12-42.12 = L'amiral Caldwell, membre dirigeant du haut commandement allié, a déclaré.
+0005.box@42.79-46.15 = Nous gagnerons cette guerre et briserons cette sombre
+0005.box@46.15-49.67 = menace que fait peser sur nous les États de la coalition.
+0005.box@50.07-51.67 = Alors, je vous le promets.
+0005.box@52.79-55.67 = Ces crimes odieux ne resteront pas impunis.
+0005.box@55.91-57.91 = Justice sera faite.
+0005.box@58.31-59.81 = Nous l'emporterons.
+0005.box@60.55-65.83 = Cette semaine, l'ANS Reliant, à nouveau en service sous le commandement de l'illustre capitaine Robert Foster,
+0005.box@65.83-70.39 = a commencé les opérations avec les membres du tout récent 45e escadron de volontaires.
+0005.box@71.03-74.47 = Les recrues ont quitté avec un moral d'acier leur station de transit pour se déployer.
+0005.box@75.45-78.17 = Cette semaine encore, le commandement allié a demandé aux citoyens de
+0005.box@78.17-81.21 = l'Alliance de contribuer dans la mesure de leurs moyens à l'effort de guerre.
+0005.box@81.77-85.29 = Toute ressource réquisitionnée doit être amenée au centre de collecte et nous
+0005.box@85.29-89.13 = devons tous faire de notre mieux pour économiser les réserves d'eau et de nourriture.
+0005.box@89.93-94.25 = C'était Heidi Moore qui vous donne rendez-vous pour le prochain bulletin d'information de ACN.
+
+# 0005a.box
+0005a.box@0.00-3.20 = Ici Heidi Moore pour le bulletin d'information de ACN.
+0005a.box@4.08-7.20 = Depuis que le haut commandement de l'Alliance a envoyé des ordres enjoignant à la
+0005a.box@7.20-11.52 = flotte de se regrouper autour de Neptune, un flot ininterrompu de survivants arrive
+0005a.box@11.52-15.44 = de nos anciennes colonies et bases orbitales aux quatre coins du système solaire.
+0005a.box@16.08-19.28 = Ces héros, qui n'ont souvent trouvé asile qu'au péril de leur vie,
+0005a.box@19.60-24.24 = nous ont rapporté de nombreux témoignages oculaires des événements intervenus sur nos anciennes colonies.
+0005a.box@24.92-29.88 = Des rapports montrent que les soldats capturés et les civils ont été emprisonnés ou sommairement exécutés.
+0005a.box@30.20-33.64 = D'autres rapports indiquent que les civils ont été rassemblés dans des camps de détention
+0005a.box@33.96-37.72 = où ils sont forcés de travailler sans qu'on leur donne suffisamment à boire et à manger.
+0005a.box@38.12-42.12 = L'amiral Caldwell, membre dirigeant du haut commandement allié, a déclaré.
+
+# 0005b.box
+0005b.box@0.33-3.69 = Nous gagnerons cette guerre et briserons cette sombre
+0005b.box@3.69-7.13 = menace que fait peser sur nous les États de la coalition.
+0005b.box@7.61-9.21 = Alors, je vous le promets.
+0005b.box@10.39-13.19 = Ces crimes odieux ne resteront pas impunis.
+0005b.box@13.51-15.19 = Justice sera faite.
+0005b.box@15.83-17.33 = Nous l'emporterons.
+
+# 0005c.box
+0005c.box@0.40-5.60 = Cette semaine, l'ANS Reliant, à nouveau en service sous le commandement de l'illustre capitaine Robert Foster,
+0005c.box@5.60-10.16 = a commencé les opérations avec les membres du tout récent 45e escadron de volontaires.
+0005c.box@10.88-14.32 = Les recrues ont quitté avec un moral d'acier leur station de transit pour se déployer.
+0005c.box@15.23-18.03 = Cette semaine encore, le commandement allié a demandé aux citoyens de
+0005c.box@18.03-20.99 = l'Alliance de contribuer dans la mesure de leurs moyens à l'effort de guerre.
+0005c.box@21.55-25.07 = Toute ressource réquisitionnée doit être amenée au centre de collecte et nous
+0005c.box@25.07-28.91 = devons tous faire de notre mieux pour économiser les réserves d'eau et de nourriture.
+0005c.box@29.71-34.03 = C'est Heidi Moore qui vous donne rendez-vous pour le prochain bulletin d'information de ACN.
+
+# 0015.box
+0015.box@0.94-5.74 = 24 juin 2160 ici Heidi Moore pour le bulletin d'information de ACN.
+0015.box@6.78-9.26 = Cette semaine, la flotte avancée a rapatrié un grand nombre de
+0015.box@9.26-12.54 = réfugiés fuyant le conflit qui embrase notre système solaire.
+0015.box@13.42-17.66 = Klaus Steiner, commandant de l'escadre d'élite allemand des Vampires et l'un des forts alliés,
+0015.box@17.98-20.94 = a fait preuve d'héroïsme en se portant au secours d'un transport civil,
+0015.box@21.26-24.62 = combattant seul face à six appareils d'une meute de chasse de la coalition.
+0015.box@26.22-29.42 = Cette semaine encore, le nombre des attaques sur les convois de l'Alliance a augmenté.
+0015.box@29.74-32.30 = Alors qu'on attribuait ces attaques aux unités de la coalition,
+0015.box@32.62-36.06 = des sources militaires penchent désormais pour l'hypothèse d'actes de piraterie.
+0015.box@37.48-38.98 = Une dépêche tombe à l'instant.
+0015.box@39.00-43.64 = Les forces d'occupation de la coalition ont écrasé sans pitié une révolte des citoyens de l'Alliance.
+0015.box@44.60-48.92 = Un des survivants fait état de la destruction de communautés entières par des troupes de la coalition.
+0015.box@49.64-53.48 = On fait état également d'exécutions arbitraires destinées à contrôler la population.
+0015.box@54.95-56.79 = Finalement, les quartiers généraux alliés demandent à la
+0015.box@56.79-59.51 = population d'abriter le nombre toujours croissant de réfugiés.
+0015.box@59.99-62.55 = Contactez le bureau de logistique de votre agglomération
+0015.box@62.55-65.35 = sur C-SCAN si vous pouvez leur apporter une aide quelconque.
+0015.box@66.31-71.03 = C'était Heidi Moore qui vous donne rendez-vous pour notre prochain bulletin d'information de ACN.
+
+# 0025.box
+0025.box@0.00-1.68 = 10 juillet 2160.
+0025.box@1.68-4.56 = Ici Heidi Moore pour le bulletin d'information de ACN.
+0025.box@5.28-8.32 = La flotte de l'Alliance escorte désormais militairement
+0025.box@8.32-10.80 = les convois et vaisseaux fuyant nos anciennes colonies.
+0025.box@11.47-13.87 = Leur destination nos bases autour de Neptune.
+0025.box@14.67-18.99 = Grâce à ce qui est maintenant connu sous le nom d'opération Bouclier, la flotte de l'Alliance a
+0025.box@18.99-23.07 = commencé à endiguer les pertes de vaisseaux qui ont ces dernières semaines mis à mal nos convois.
+0025.box@23.63-27.47 = Lors d'une patrouille de routine, un escadron de Runnins basé sur le Yamato
+0025.box@27.79-31.95 = a attaqué par surprise et détruit le navire de la coalition CS Potchenka.
+0025.box@32.76-34.92 = Le haut commandement pense que le Potchenka était le
+0025.box@34.92-37.72 = vaisseau de commandement avancé des chasseurs de la coalition.
+0025.box@38.36-40.92 = On rapporte que le commandement militaire est encouragé de constater
+0025.box@40.92-43.88 = que nos escadrons sont à même de résister et contre-attaquer.
+0025.box@44.44-48.68 = Cette semaine, nous avons appris également la triste nouvelle de la destruction de l'escadron des Hornets.
+0025.box@49.40-51.24 = Alors qu'ils protégeaient un convoi de civils,
+0025.box@51.56-55.56 = les Hornets ont été détruits par les escadrons d'escorte des croiseurs de la coalition.
+0025.box@56.25-60.81 = Lors de ce combat auquel participaient également les volontaires du 45e et l'escadron Puma,
+0025.box@61.29-64.73 = l'ANS Yamato arriva au moment crucial, ce qui inversa le cours de la
+0025.box@64.73-68.73 = bataille et permit la destruction du CS Zakov et d'un autre croiseur.
+0025.box@69.05-72.65 = C'est le fameux commandant du Yamato, le capitaine Mukai, qui dirigeait cette attaque.
+0025.box@73.21-76.89 = C'était Heidi Moore qui vous donne rendez-vous pour notre prochain bulletin d'information.
+
+# 0035.box
+0035.box@0.68-2.28 = 19 juillet 2160.
+0035.box@2.28-5.24 = Ici Heidi Moore pour le bulletin d'information de ACN.
+0035.box@6.78-9.42 = L'as de l'Alliance, Klaus Steiner et son escadron de vampires,
+0035.box@9.74-13.26 = ont mené une attaque audacieuse sur une cible ennemie stratégique que l'on pensait être une
+0035.box@13.26-17.42 = base de haute technologie top secrète située au sein de la zone contrôlée par la coalition.
+0035.box@18.81-21.93 = Le commandement de l'Alliance n'a pas fourni de détails, mais des sources indiquent que des
+0035.box@21.93-26.65 = éléments du nouveau 45e escadron de volontaires auraient également participé à cette action.
+0035.box@28.01-31.69 = Aujourd'hui, le haut commandement allié accuse l'amiral Kulov de crimes de guerre.
+0035.box@32.65-37.45 = L'un des principaux chefs militaires de la coalition, Kulov est soupçonné d'être le cerveau derrière les
+0035.box@37.45-40.09 = attaques surprises du début de ce conflit et d'être le
+0035.box@40.09-43.05 = responsable du massacre de nombreux prisonniers et civils.
+0035.box@44.75-49.23 = Bien que la flotte avancée semble jusqu'à maintenant réussir à conserver le contrôle sur la ligne de front,
+0035.box@49.63-54.27 = la situation reste préoccupante et les réserves des colonies de l'Alliance diminuent dangereusement.
+0035.box@55.23-59.31 = Interrogé à ce sujet, l'amiral Caldwell a déclaré que le peuple de l'Alliance devait
+0035.box@59.31-62.91 = donner le temps à ses dirigeants et aux forces militaires de redresser la situation.
+0035.box@63.79-66.19 = L'amiral Caldwell n'a pas donné plus de détails.
+0035.box@67.18-70.78 = C'était Heidi Moore qui vous donne rendez-vous pour notre prochain bulletin d'information.
+
+# 0045.box
+0045.box@0.59-5.15 = 7 août 2160 ici Heidi Moore pour le bulletin d'information de ACN.
+0045.box@6.70-10.14 = Aujourd'hui, le commandement de l'Alliance indique qu'un réseau satellite de surveillance
+0045.box@10.38-14.22 = et de fortification de défense a été établi autour d'une nouvelle base de Neptune.
+0045.box@15.35-18.63 = Leur objectif est de protéger le regroupement des civils et des forces militaires.
+0045.box@19.87-22.11 = Le commandant de l'Alliance est confiant pour la sécurité de ce
+0045.box@22.11-25.55 = secteur et affirme qu'une consolidation supplémentaire est possible.
+0045.box@27.99-31.11 = Avec la chute de Fort Arthur et les attaques sur Fort Rushmore,
+0045.box@31.43-35.43 = les vaisseaux alliés en fuite continuent de se replier vers la relative sécurité de Neptune.
+0045.box@36.47-40.23 = Les sources militaires précisent que cette situation ne se prolongera pas car il y a peu
+0045.box@40.23-43.59 = de chances que les retardataires puissent traverser les lignes avancées de la coalition.
+0045.box@45.19-49.35 = D'autres rapports indiquent que l'escadron américain des Hellcats a changé d'affectation.
+0045.box@49.83-53.67 = De la flotte de défense de Neptune, il a été transféré sur l'ANS Endeavor.
+0045.box@54.95-58.55 = Le commandement de l'Alliance indique que l' Endeavor est maintenant totalement opérationnel.
+0045.box@60.09-63.77 = C'était Heidi Moore qui vous donne rendez-vous pour notre prochain bulletin d'information.
+
+# 0055.box
+0055.box@0.08-4.32 = 15 août 2160 ici Heidi Moore pour le bulletin d'information de ACN.
+0055.box@5.36-8.72 = Les actes de piraterie continuent toujours dans la zone contrôlée par l'Alliance.
+0055.box@9.04-11.52 = Ces actions se sont intensifiées et il semble que des
+0055.box@11.52-14.16 = éléments incontrôlés de l'Alliance en soient responsables.
+0055.box@14.54-17.02 = Bien que le haut commandement n'ait pas confirmé cette information,
+0055.box@17.42-21.18 = des sources sûres indiquent qu'une enquête interne serait en cours sur un acte de piraterie
+0055.box@21.50-25.42 = impliquant le colonel McGann, soupçonné d'avoir pris part à plusieurs incidents récents.
+0055.box@26.22-29.98 = Cette semaine encore, les Cougars, le contingent de chasseurs de l'ANS Mitchell,
+0055.box@30.30-34.22 = ont participé à la rude bataille qui les a opposés à un groupe de vaisseaux de la coalition.
+0055.box@35.39-39.39 = Les Cougars ont détruit deux désespoirs du navire ainsi que plusieurs de ses chasseurs.
+0055.box@40.60-44.76 = On rapporte que le reste du groupe de vaisseaux de la coalition a battu en retraite vers Saturne.
+0055.box@45.48-49.16 = C'était Heidi Moore qui vous donne rendez-vous pour notre prochain bulletin d'information.
+
+# 0065.box
+0065.box@0.79-5.51 = 26 août 2160 ici Heidi Moore pour le bulletin d'information de ACN.
+0065.box@6.76-9.80 = Cette semaine, l'as de l'Alliance Klaus Steiner a sauvé un
+0065.box@9.80-12.84 = vaisseau médical civil attaqué par les forces de la coalition.
+0065.box@14.15-18.71 = Steiner repoussant les forces ennemies a permis à son escadron de partir protéger le convoi.
+0065.box@20.46-25.34 = Les chasseurs ennemis, vraisemblablement membres de l'infâme escadron du Soleil Noir, ont été détruits.
+0065.box@26.38-31.34 = Aujourd'hui, l'amiral Caldwell a remis la croix navale à Klaus Steiner à bord de l'ANS Bremen.
+0065.box@32.65-35.37 = L'amiral Caldwell, déjà le plus puissant commandant de l'Alliance,
+0065.box@35.69-39.85 = a récemment annoncé qu'il allait se présenter à la présidence du nouveau Sénat de l'Alliance.
+0065.box@41.11-44.63 = Le président élu sera à la tête de l'ensemble des nations membres de l'Alliance,
+0065.box@44.87-46.47 = ce jusqu'à la fin des hostilités.
+0065.box@47.82-50.78 = S'il est élu, il ne sera pas seulement chef suprême des forces alliées,
+0065.box@51.10-54.22 = mais également leader de tous les peuples libres du système solaire.
+0065.box@55.50-59.18 = C'était Heidi Moore qui vous donne rendez-vous pour notre prochain bulletin d'information.
+
+# 0075.box
+0075.box@0.00-1.84 = Vingt-deux septembre deux mille cent soixante.
+0075.box@1.92-4.88 = Ici Heidi Moore pour le bulletin d'information de ACN.
+0075.box@5.44-9.28 = Avec Fort Rochmore dans le secteur de Rannus tombé aux mains de la coalition,
+0075.box@9.68-13.20 = le secteur de Neptune est maintenant le seul secteur libre du système solaire.
+0075.box@13.68-16.16 = De nombreux survivants de Fort Rochmore se sont échappés,
+0075.box@16.40-20.64 = mais une fois encore des rapports signalent les exécutions sommaires de civils et de militaires.
+0075.box@21.20-24.32 = Le haut commandement de l'Alliance estime qu'il n'y aura pas d'autres réfugiés.
+0075.box@24.63-27.83 = Des sources militaires indiquent que la coalition a formé un rideau autour de
+0075.box@27.83-31.99 = Neptune et qu'aucun vaisseau ne pourra passer sans une lourde escorte militaire.
+0075.box@33.42-37.26 = Les pilotes de chasse de la flotte sont à nouveau au premier plan, tandis que les Chacals et
+0075.box@37.26-42.06 = l'escadron des Volontaires du 45e sont récompensés pour les efforts fournis ces derniers mois.
+0075.box@43.11-46.63 = Le 45e, qui a obtenu des résultats étonnants pour un escadron de bleus,
+0075.box@47.03-48.95 = a reçu les félicitations du haut commandement.
+0075.box@50.07-52.39 = De la vie générale, les unités telles que le 45e,
+0075.box@52.39-55.27 = c'est-à-dire sans aucune expérience militaire avant le conflit,
+0075.box@55.67-58.71 = devaient être exclusivement affectées à des tâches secondaires.
+0075.box@59.51-62.31 = Les réussites du 45e vont certainement modifier ces idées.
+0075.box@63.43-67.03 = C'était Heidi Moore qui vous donne rendez-vous pour notre prochain bulletin d'information.
+
+# 0085.box
+0085.box@0.67-5.23 = Trente octobre deux mille cent soixante ici Heidi Moore pour le bulletin d'information de ACN.
+0085.box@6.75-10.99 = De nouveaux actes de piratrices sont produits aux confins des secteurs avancés de l'Alliance.
+0085.box@11.91-14.55 = Ces rapports confirment qu'un groupe de pilotes très entraînés a été
+0085.box@14.55-17.75 = impliqué dans la capture de cargos et de vaisseaux de ravitaillement.
+0085.box@18.63-22.47 = Dans un communiqué publié aujourd'hui, le haut commandement de l'Alliance demande à tous
+0085.box@22.47-27.11 = les convois civils et militaires de lui signaler immédiatement toute présence de ces pirates.
+0085.box@28.15-32.07 = Toutes les tentatives pour poursuivre ces unités incontrôlées ont jusqu'à présent échoué.
+0085.box@33.45-37.53 = Le commandement a confirmé que ces unités sont dirigées par le colonel John McGann,
+0085.box@37.93-40.89 = vétéran de l'Alliance que l'on croyait mort au combat il y a quelques semaines.
+0085.box@41.85-44.17 = D'autres dépêches annoncent les premiers sondages d'opinion
+0085.box@44.17-46.33 = concernant l'élection prochaine du nouveau président.
+0085.box@47.85-53.21 = Si les élections avaient lieu aujourd'hui, l'amiral Caldwell serait élu avec 73 % des voix.
+0085.box@54.22-57.90 = C'était Heidi Moore qui vous donne rendez-vous pour notre prochain bulletin d'information.
+
+# 0095.box
+0095.box@0.79-2.39 = Treize novembre deux mille cent soixante.
+0095.box@2.39-5.35 = Ici Heidi Moore pour le bulletin d'information de ACN.
+0095.box@6.67-8.51 = Voici l'information principale de la journée.
+0095.box@8.83-12.59 = La flotte de l'Alliance, désormais regroupée, affranchit un nouveau cap dans la guerre.
+0095.box@13.74-17.18 = Depuis des mois, la flotte menait une action défensive désespérée,
+0095.box@17.42-20.22 = mais ces dernières semaines, les opérations sont devenues plus agressives.
+0095.box@21.95-27.07 = Interrogé sur ses opérations, l'amiral Caldwell a déclaré qu'il était grand temps de passer à l'offensive.
+0095.box@28.27-29.77 = Une dépêche vient de tomber.
+0095.box@29.55-32.83 = Le Conseil de la Coalition vient d'imposer la loi martiale sur Mars.
+0095.box@33.71-37.87 = D'autres rapports font état de nombreuses violences contre nos colons établis sur la planète rouge.
+0095.box@38.83-43.07 = Il semble que des milliers d'entre eux aient été tués ou faits prisonniers lors de récents affrontements.
+0095.box@43.87-46.99 = La Coalition a imposé de nouvelles mesures draconiennes de rationnement.
+0095.box@48.04-51.56 = Le commandement de l'Alliance a déclaré que tous les membres du Conseil de la coalition
+0095.box@51.80-56.52 = seraient traduits en justice pour crime de guerre et que justice sera faite, quoi qu'il en coûte.
+0095.box@57.83-61.43 = C'était Heidi Moore qui vous donne rendez-vous pour notre prochain bulletin d'information.
+
+# 0105.box
+0105.box@0.00-1.76 = Vingt et un novembre deux mille cent soixante.
+0105.box@1.76-4.64 = Ici Heidi Moore pour les bulletins d'information de ACN.
+0105.box@4.64-8.16 = Le colonel Pierre Besson, un officier de haut rang appartenant au
+0105.box@8.16-11.60 = service secret français, a été arrêté aujourd'hui pour espionnage.
+0105.box@12.00-15.60 = Les rapports indiquent que des informations fournies par sa femme ont permis son arrestation.
+0105.box@16.40-19.60 = Le colonel Besson avait accès aux informations top secret de l'Alliance.
+0105.box@20.23-23.27 = Aucune information n'a encore filtré sur le genre d'information qu'il aurait
+0105.box@23.27-27.27 = pu transmettre à la coalition, ni sur la durée de ses activités d'espionnage.
+0105.box@27.91-30.71 = Nous vous tiendrons informés dès que nous disposerons de plus de précisions.
+0105.box@31.27-33.75 = On assiste encore à une recrudescence des actes de piraterie.
+0105.box@34.23-36.71 = Un autre convoi militaire allié en a fait été attaqué.
+0105.box@37.19-40.71 = Des sources militaires nous indiquent que ce problème devenait désormais une des priorités.
+0105.box@41.69-44.81 = Non seulement notre approvisionnement est en péril, mais des vaisseaux militaires
+0105.box@44.81-48.81 = supplémentaires ont dû être détournés pour protéger toutes les voies suivies par les convois.
+0105.box@49.93-53.61 = Les renseignements militaires n'ont pas encore localisé la base d'opération des pirates.
+0105.box@54.25-58.57 = Compte tenu de l'aggravation du conflit, l'arrestation des pirates risque de prendre un certain temps.
+0105.box@59.53-63.93 = C'était Heidi Moore qui vous donne rendez-vous pour notre prochain bulletin d'information de ACN.
+
+# 0115.box
+0115.box@0.00-1.76 = 4 janvier 2161.
+0115.box@1.76-4.72 = Ici Heidi Moore pour le bulletin d'information de ACN.
+0115.box@6.47-9.99 = Les rapports indiquent que la flotte avancée de l'Alliance a mené son raid le plus audacieux
+0115.box@9.99-14.31 = depuis le début du conflit, avec l'attaque d'une installation d'amarrage en orbite de Saturne.
+0115.box@15.19-18.15 = Cette attaque démontre que la flotte est maintenant décidée à contre-attaquer
+0115.box@18.15-21.03 = et témoigne du progrès accompli cette année par les forces alliées.
+0115.box@22.31-25.83 = Après la trahison de Deimos, les forces de l'Alliance semblaient proches de la défaite.
+0115.box@26.70-31.34 = Grâce à cette offensive, la pression a été réduite sur nos dernières stations de colonies autour de Neptune.
+0115.box@33.19-36.63 = Fort Rushmore, dans le secteur de Uranus, est retombé entre les mains de l'Alliance
+0115.box@36.63-40.79 = après que les vaisseaux Endeavor, Bremen et Yamato, soutenus par les troupes au sol,
+0115.box@41.03-44.55 = ont attaqué et détruit les dernières forces de la coalition qui défendaient la base.
+0115.box@45.75-49.03 = L'amiral Caldwell a déclaré : « La libération de Fort Rushmore
+0115.box@49.11-51.51 = est une preuve de l'habileté et du courage de nos forces. »
+0115.box@52.84-56.68 = Elle constituera le premier pas de notre marche pour la libération de nos anciens territoires.
+0115.box@58.25-61.77 = C'était Heidi Moore qui vous donne rendez-vous pour notre prochain bulletin d'information.
+
+# 0125.box
+0125.box@0.08-4.80 = De février 2161, ici Heidi Moore pour les bulletins d'information de ACN.
+0125.box@5.60-7.68 = Voici la principale information de la journée.
+0125.box@8.08-13.04 = Lors du procès du colonel Pierre Besson accusé de trahison, le procureur a présenté ses arguments.
+0125.box@13.68-17.36 = Le colonel Besson est notamment accusé d'avoir transmis des informations relatives
+0125.box@17.36-21.20 = à la présence et aux activités de la flotte alliée avant le début de la guerre.
+0125.box@21.93-24.97 = S'il est jugé coupable, le colonel sera sans doute exécuté.
+0125.box@26.09-30.33 = Dans une autre dépêche qui vient de nous arriver, nous apprenons que l'escadron italien 503,
+0125.box@30.33-34.89 = plus connu sous le nom des Stingers, a engagé un convoi de la coalition fortement défendu.
+0125.box@35.53-39.45 = Les Stingers ont tenté à plusieurs reprises de détruire l'escorte militaire du convoi,
+0125.box@39.85-45.13 = vraisemblablement constituée du CS Krelov et de ses chasseurs, mais ils ont presque totalement été détruits.
+0125.box@45.85-49.53 = Les quelques éléments restants de l'escadron se sont repliés en attendant les renforts.
+0125.box@49.85-52.17 = Comme à la coutume, la coalition n'a pas fait de prisonniers.
+0125.box@52.49-57.21 = Les pilotes auraient été sommairement exécutés dans leurs capsules d'éjection avant que le convoi ne reparte.
+0125.box@57.93-60.81 = Une fois de plus, la coalition s'est illustrée en bafouant
+0125.box@60.81-63.05 = les codes de conduite militaire et les droits de l'homme.
+0125.box@64.41-68.65 = Indignés par cette nouvelle, les sénateurs de l'Alliance ont juré de traduire en justice les responsables.
+0125.box@69.13-70.89 = Quoi qu'il en soit, en cet instant,
+0125.box@70.89-73.93 = nos pensées vont vers les familles de ces valeureux combattants et combattantes.
+0125.box@74.73-78.89 = C'était Heidi Moore qui vous donne rendez-vous pour notre prochain bulletin d'information de ACN.
+
+# 0135.box
+0135.box@0.55-2.63 = Vingt et un février deux mille cent soixante et un.
+0135.box@2.95-6.07 = Ici Heidi Moore pour le bulletin d'information de ACN.
+0135.box@7.56-9.06 = Voici la principale information.
+0135.box@9.56-12.12 = Le moral est au beau fixe car les rapports indiquent que la coalition
+0135.box@12.12-15.48 = semble retirer ses chasseurs pour les regrouper autour de Saturne.
+0135.box@16.60-20.04 = On pense toutefois que le plus gros de la flotte de la coalition se dirige vers
+0135.box@20.04-23.64 = les secteurs de la ligne de front pour renforcer la flotte avancée de la coalition.
+0135.box@24.84-28.52 = Les forces alliées sont prêtes pour ce qui pourrait devenir la phase la plus sanglante de la guerre.
+0135.box@30.22-33.50 = Autre information : les volontaires du 45e auraient un nouveau nom.
+0135.box@34.54-39.58 = La remarque de l'assalié Klaus Steiner, qui a comparé leur courage et leur habileté au Tigre volant,
+0135.box@39.90-43.50 = escadron de volontaires de la Seconde Guerre mondiale, vient d'être confirmée.
+0135.box@44.68-47.32 = Le commandement de l'Alliance les a officiellement rebaptisés
+0135.box@47.40-51.08 = Tigres du 45e en reconnaissance de leurs actes de bravoure.
+0135.box@51.96-53.46 = Bien joué, les Tigres.
+0135.box@54.44-58.52 = C'était Heidi Moore qui vous donne rendez-vous pour notre prochain bulletin d'information.
+
+# 0145.box
+0145.box@0.95-2.45 = 6 mars 2161.
+0145.box@2.79-5.83 = Ici Heidi Moore pour le bulletin d'information de ACN.
+0145.box@7.19-12.23 = Les forces alliées, avec notamment les vaisseaux Yamato et Washington, ont percé les lignes de la coalition,
+0145.box@12.55-15.51 = détruisant des convois ennemis ainsi qu'une base avancée d'approvisionnement.
+0145.box@18.20-21.80 = Bien que cette dernière ait tenté de contre-attaquer, les offensives menées par
+0145.box@21.80-25.24 = l'Alliance sur d'autres lignes de front ont empêché l'arrivée de leurs renforts.
+0145.box@27.56-31.80 = Une fois de plus, les nouvelles tactiques plus agressives du commandement de l'Alliance semblent payantes,
+0145.box@32.04-34.92 = car la coalition doit maintenant adopter une position défensive.
+0145.box@36.04-39.24 = Si l'Alliance peut maintenir la pression jusqu'à l'arrivée des renforts,
+0145.box@39.56-42.04 = la coalition ne possédera pas de force pour contre-attaquer.
+0145.box@43.56-47.64 = L'amiral Caldwell devrait être élu premier président de l'Alliance après
+0145.box@47.64-51.96 = que son principal rival Terrance Hanlay se soit retiré de la course.
+0145.box@52.92-54.84 = Hanlay, qui a refusé d'être interviewé,
+0145.box@55.08-58.92 = a envoyé une déclaration de presse indiquant qu'il se retirait pour problèmes de santé.
+0145.box@60.07-64.79 = C'était Heidi Moore qui vous donne rendez-vous pour notre prochain bulletin d'information de ACN.
+
+# 0155.box
+0155.box@1.23-5.87 = 15 avril 2161 ici Heidi Moore pour le bulletin d'information de ACN.
+0155.box@7.40-10.04 = Nous venons de recevoir un rapport indiquant que les forces alliées,
+0155.box@10.36-13.00 = menées par les Tigres du 45e du vaisseau Reliant,
+0155.box@13.40-17.64 = ont détruit une base de mercenaires utilisée par des déserteurs de l'Alliance et de la coalition.
+0155.box@19.27-22.55 = Les renseignements militaires pensent qu'ils sont responsables des raids contre les convois.
+0155.box@24.11-26.75 = L'amiral Caldwell a félicité les Tigres pour leur exploit
+0155.box@27.07-29.55 = et a déclaré qu'ils étaient un exemple pour toute l'Alliance.
+0155.box@31.50-34.94 = Le dernier chapitre du procès du colonel Pierre Besson s'est joué aujourd'hui.
+0155.box@36.39-39.59 = Déclaré coupable par la cour de trois chefs d'accusation pour trahison,
+0155.box@40.07-42.39 = le colonel Besson a été condamné à mort.
+0155.box@43.37-48.41 = Le colonel Besson est resté silencieux pendant la durée du procès et n'a pas réagi à la lecture du jugement.
+0155.box@49.45-52.01 = Il sera exécuté dimanche par un peloton d'exécution.
+0155.box@53.87-57.39 = C'était Heidi Moore qui vous donne rendez-vous pour notre prochain bulletin d'information.
+
+# 0165.box
+0165.box@0.83-2.67 = 25 mai 2161.
+0165.box@2.67-5.55 = Ici Heidi Moore pour le bulletin d'information de ACN.
+0165.box@6.83-9.79 = Les forces de l'Alliance ont remporté plusieurs victoires ces dernières semaines.
+0165.box@10.67-15.47 = Toutefois, les forces de la coalition ont contre-attaqué et réussi à s'infiltrer loin derrière nos lignes.
+0165.box@16.51-20.51 = Les voies d'approvisionnement ont été coupées suite à l'attaque et à la destruction de nos convois.
+0165.box@21.35-25.67 = Lors d'un accrochage, l'ANS Valiant, commandée par l'amiral Jacobs, a été détruite.
+0165.box@26.87-29.83 = Ce groupe d'assaut de la coalition dirigé par le CS Pukov,
+0165.box@30.07-33.99 = vaisseau mère de la Garde Noire, est depuis reparti derrière les lignes de la coalition.
+0165.box@35.03-37.83 = Steiner, qui était un ami proche de l'amiral Jacobs,
+0165.box@38.31-41.43 = a déclaré que les actions de la Garde Noire seraient doublement vengées.
+0165.box@42.38-46.46 = C'était Heidi Moore qui vous donne rendez-vous pour notre prochain bulletin d'information.
+
+# 0175.box
+0175.box@1.16-3.32 = 6 juin 2161.
+0175.box@3.32-5.96 = Ici Heidi Moore pour le bulletin d'information de ACN.
+0175.box@7.48-11.72 = La flotte alliée a remporté ce qui constitue jusqu'ici sa plus grande victoire dans le conflit.
+0175.box@12.52-16.60 = Lors d'une opération combinée, le vaisseau de première classe Gagarine a été détruit.
+0175.box@17.32-21.40 = La disparition d'un de ses plus puissants vaisseaux est une lourde perte pour la coalition,
+0175.box@21.96-24.84 = mais plus encore, c'est le signe que l'alliance peut gagner la guerre.
+0175.box@26.86-29.42 = En dépit de cette victoire, les sources militaires se sont
+0175.box@29.42-32.38 = empressées de signaler que la coalition était loin de vaciller.
+0175.box@33.26-37.42 = Les derniers rapports indiquent qu'elle possède encore deux fois plus de vaisseaux que l'Alliance.
+0175.box@39.40-43.24 = C'était Heidi Moore qui vous donne rendez-vous pour notre prochain bulletin d'information.
+
+# 0185.box
+0185.box@0.00-2.48 = 24 juin 2161.
+0185.box@2.48-5.28 = Ici Heidi Moore pour le bulletin d'information de ACN.
+0185.box@5.28-8.80 = Le commandement de l'Alliance a annoncé une triste perte.
+0185.box@9.44-12.80 = L'un de nos officiers les plus respectés, le capitaine Robert Foster.
+0185.box@14.09-19.21 = Le capitaine Foster, honoré pour la façon dont il a mené les Volontaires du 45e et en a fait
+0185.box@19.21-24.09 = l'une des meilleures escadres de la flotte alliée, a sacrifié sa vie pour sauver ses pilotes et son équipage,
+0185.box@24.41-27.29 = ainsi que plusieurs autres navires qui se trouvaient dans le voisinage.
+0185.box@28.17-33.85 = Tandis que les Tigres luttèrent de manière désespérée, Foster a lancé le Reliant contre le CS Volga,
+0185.box@34.25-37.85 = détruisant les deux vaisseaux mais permettant aux Tigres et aux autres vaisseaux de se replier.
+0185.box@39.07-41.71 = Son sacrifice a permis de détruire l'un des plus gros vaisseaux de la
+0185.box@41.71-45.07 = coalition et de tuer l'amiral Petrov qui était à la tête du vaisseau.
+0185.box@45.87-49.63 = Ivan Petrov, dit le boucher, l'infâme chef de la Garde noire,
+0185.box@49.63-52.27 = a ainsi reçu un message clair de la part des Tigres,
+0185.box@52.59-55.71 = lui indiquant qu'ils allaient faire payer à la Garde noire ses atrocités.
+0185.box@57.13-61.37 = Le commandement de l'Alliance a ordonné au Yamato, le vaisseau mère de l'escadron des Ronins,
+0185.box@61.69-64.33 = d'accueillir de manière permanente les Tigres du quarante-cinquième.
+0185.box@65.55-69.15 = C'était Heidi Moore qui vous donne rendez-vous pour notre prochain bulletin d'information.
+
+# 0195.box
+0195.box@0.00-4.72 = 1er juillet 2161 ici Heidi Moore pour le bulletin d'information de ACN.
+0195.box@5.44-9.04 = Cette semaine nous apporte la paix à nouvelle que l'Alliance a connue depuis le début de la guerre.
+0195.box@9.60-13.76 = Las et héros de l'Alliance Klaus Steiner ainsi que les escadrons des Vampires sont
+0195.box@13.76-18.24 = tombés dans une embuscade et ont été éliminés par Ivan Petrov et sa Garde noire.
+0195.box@18.64-21.76 = Leur vaisseau ANS Bremen a également été détruit.
+0195.box@22.54-24.46 = La nouvelle a affecté le moral de toute l'Alliance,
+0195.box@24.70-28.30 = car Steiner et son escadron étaient considérés comme les meilleurs éléments de l'Alliance.
+0195.box@28.86-30.62 = Le fait qu'Ivan Petrov, dit le boucher,
+0195.box@30.62-34.46 = soit responsable de leur mort n'a fait que renforcer l'effet produit par cette nouvelle.
+0195.box@35.18-38.86 = L'amiral Caldwell a appelé les forces alliées à redoubler d'efforts suite à la mort de Steiner.
+0195.box@39.82-41.66 = Il a ordonné aux escadrons, comme ceux des Tigres,
+0195.box@41.66-45.34 = de se tenir prêts afin de chasser la coalition des territoires occupés.
+0195.box@45.87-49.31 = C'était Heidi Moore qui vous donne rendez-vous pour notre prochain bulletin d'information.
+
+# 0205.box
+0205.box@0.71-2.31 = 11 août 2061.
+0205.box@2.63-5.59 = Ici Heidi Moore pour les bulletins d'information de ACN.
+0205.box@7.31-10.83 = La nouvelle du jour pour le commandement de l'Alliance est que l'amiral Kulov,
+0205.box@11.15-14.35 = l'un des criminels de guerre les plus recherchés, vient d'être capturé.
+0205.box@15.31-18.43 = Kulov, cerveau de l'attaque surprise de la coalition au début du conflit,
+0205.box@18.83-23.87 = est également soupçonné d'avoir assassiné de sang-froid de nombreux prisonniers de guerre et civils.
+0205.box@25.51-27.67 = La nouvelle a fait remonter le moral des forces de l'Alliance,
+0205.box@27.67-30.47 = qui était au plus bas après l'annonce de la perte de Klaus Steiner.
+0205.box@31.59-36.71 = Il semble également que la capture de Kulov soit largement à mettre à l'actif des Tigres du 45e.
+0205.box@37.91-41.03 = L'Alliance continue à repousser les lignes de bataille autour des lunes de Saturne.
+0205.box@41.83-44.71 = Les rapports indiquent que la libération de Titan est proche.
+0205.box@45.40-47.64 = Cette action permettra de renforcer l'Alliance en
+0205.box@47.64-50.12 = fournissant de nombreuses ressources pour l'effort de guerre.
+0205.box@50.84-54.52 = C'était Heidi Moore qui vous donne rendez-vous pour notre prochain bulletin d'information.
+
+# 0215.box
+0215.box@0.00-2.48 = 21 septembre 2161.
+0215.box@2.48-5.44 = Ici Heidi Moore pour le bulletin d'information de ACN.
+0215.box@6.24-10.64 = Avec l'annonce de la destruction du vaisseau mère utilisé par la coalition pour défendre Titan,
+0215.box@11.12-13.52 = la prise de Titan par l'Alliance semble inéluctable.
+0215.box@14.00-17.92 = Les vaisseaux de transport de troupes d'invasion quittent en grand nombre la région de Neptune.
+0215.box@18.63-21.43 = Bien que les forces de la coalition sur Titan soient isolées,
+0215.box@21.91-26.71 = les rapports indiquent que la coalition a envoyé sa seconde flotte pour briser le blocus des alliés.
+0215.box@27.19-29.91 = Le haut commandement renforce sa position autour de Saturne
+0215.box@30.23-33.11 = afin de donner le temps à ses troupes de libérer Titan.
+0215.box@33.91-37.75 = La nouvelle de la prochaine libération de Titan est accueillie de manière contrastée.
+0215.box@38.39-40.71 = Beaucoup sont enthousiastes à l'idée de retrouver des membres
+0215.box@40.71-43.03 = de leur famille perdus de vue depuis le début du conflit.
+0215.box@43.72-47.56 = D'autres craignent le pire suite aux nombreux rapports terrifiants des réfugiés sur les
+0215.box@47.56-51.40 = traitements infligés aux civils et aux prisonniers lors des premiers mois du conflit.
+0215.box@52.12-55.80 = C'était Heidi Moore qui vous donne rendez-vous pour notre prochain bulletin d'information.
+0215.box@56.44-57.94 = Bonsoir.
+
+# 0225.box
+0225.box@0.00-1.76 = Dix sept octobre deux mille cent soixante et un.
+0225.box@1.92-4.88 = Ici Heidi Moore pour le bulletin d'information de ACN.
+0225.box@5.36-7.92 = La guerre aurait pu prendre aujourd'hui un tournant décisif.
+0225.box@8.56-12.08 = Le quartier général de l'Alliance, situé à proximité de Neptune,
+0225.box@12.40-16.32 = a été attaqué par surprise par les forces de la coalition qui avaient contourné Saturne.
+0225.box@17.26-21.26 = Une fois de plus, ce sont les escadres de Ronin qui ont contrecarré les actions de la
+0225.box@21.26-25.98 = coalition en détruisant plusieurs vaisseaux ennemis ainsi que des navires de soutien.
+0225.box@27.18-30.22 = Les forces de la coalition se sont retranchées derrière leurs propres lignes.
+0225.box@31.42-34.06 = Autre information, les forces de l'Alliance qui forment un
+0225.box@34.06-37.26 = barrage autour de Titan ont repoussé les forces de la coalition.
+0225.box@38.25-41.37 = Les forces terrestres alliées ont libéré un tiers de la population de Titan.
+0225.box@42.25-45.13 = Il semble que la victoire alliée ne soit plus qu'une question de temps.
+0225.box@46.09-47.59 = Mais le prix à payer est élevé.
+0225.box@47.77-51.05 = Le conflit a déjà fait plus d'un million de morts dans les rangs de l'Alliance.
+0225.box@51.61-55.29 = C'était Heidi Moore qui vous donne rendez-vous pour notre prochain bulletin d'information.
+
+# 0235.box
+0235.box@0.00-1.76 = Cinq novembre deux mille cent soixante et un.
+0235.box@2.16-5.28 = Ici Heidi Moore pour le bulletin d'information de ACN.
+0235.box@5.77-8.81 = Nous recevons aujourd'hui même des rapports indiquant que Klaus Steiner,
+0235.box@9.13-11.53 = que l'on pensait mort, est en fait sain et sauf.
+0235.box@11.93-15.61 = Ce sont les Tigres volants qui ont mené l'opération qui a permis de libérer Steiner,
+0235.box@15.93-18.09 = gardé à bord d'un navire prison de la coalition.
+0235.box@18.81-23.29 = Aucun commentaire n'a été fait par l'armée sur l'état de santé de Steiner ni sur l'action menée,
+0235.box@23.61-27.29 = mais on sait que Steiner est vivant et qu'il récupère à bord de l'ANS Yamato.
+0235.box@27.85-31.77 = Cette nouvelle se répand rapidement dans toute la flotte de l'Alliance et l'amiral Caldwell
+0235.box@31.77-36.01 = aurait parlé à Steiner en personne pour lui souhaiter la bienvenue après cette dure épreuve.
+0235.box@36.73-40.09 = Aujourd'hui également, les forces de l'Alliance sur Titan ont
+0235.box@40.09-44.33 = finalement libéré la capitale Talius après une lutte terrestre acharnée.
+0235.box@44.91-48.67 = Le dernier bâtiment à avoir été pris a été le quartier général de la coalition.
+0235.box@49.23-53.63 = Plusieurs officiers et des officiels de haut niveau ont été capturés et arrêtés.
+0235.box@54.19-56.35 = Tous ont été accusés de crimes de guerre.
+0235.box@56.99-60.91 = C'était Heidi Moore qui vous donne rendez-vous pour notre prochain bulletin d'information.
+
+# 0245.box
+0245.box@0.91-2.67 = Huit décembre deux mille cent soixante et un.
+0245.box@3.07-6.03 = Ici Heidi Moore pour le bulletin d'information de ACN.
+0245.box@6.67-10.35 = Cette semaine, l'amiral Kulov s'est échappé tandis qu'il était escorté depuis
+0245.box@10.35-14.19 = le Yamato vers le centre de commandement de l'Alliance autour de Neptune.
+0245.box@15.07-18.19 = La Garde Noire, menée par Ivan Petrov, dit le Boucher,
+0245.box@18.51-21.63 = a attaqué et complètement détruit son escorte, les Runnins.
+0245.box@22.51-26.43 = Il semblerait que le commandement de l'Alliance ait très mal pris la nouvelle de cette fuite.
+0245.box@26.99-29.15 = Les Tigres, qui ont perdu leur escadron frère,
+0245.box@29.55-34.59 = ont déclaré être plus déterminés que jamais à en finir une bonne fois pour toutes avec la Garde Noire.
+0245.box@35.43-39.75 = Klaus Steiner, qui a été libéré il y a quelques semaines, a donné hier sa première interview.
+0245.box@40.55-44.87 = Il a refusé de décrire en détail son épreuve, mais il s'est félicité du courage de ses
+0245.box@44.87-50.07 = sauveteurs et a déclaré qu'il était reposé et prêt à rejoindre la lutte contre la coalition.
+0245.box@50.63-52.63 = C'était Heidi Moore pour ACN.
+
+# 0255.box
+0255.box@0.68-2.68 = Trente décembre deux mille cent soixante et un.
+0255.box@3.16-6.12 = Ici Heidi Moore pour le bulletin d'information de ACN.
+0255.box@6.52-10.28 = Titan a finalement été libéré cette semaine lorsque la dernière poche de
+0255.box@10.28-13.96 = résistance de la coalition a été détruite par les forces de l'alliance.
+0255.box@14.12-17.00 = La colonie de panique a été le cadre de la victoire finale.
+0255.box@17.42-20.62 = Les forces de la coalition tenez bon dans leurs forteresses situées sur la
+0255.box@20.62-24.46 = montagne jusqu'à ce que les Marines de l'Alliance en franchissent le périmètre.
+0255.box@24.78-28.54 = On signale toujours la présence de bandes isolées de la coalition autour de Titan,
+0255.box@29.10-31.66 = mais toutes les défenses organisées sont maintenant détruites.
+0255.box@32.14-34.78 = Les ingénieurs de l'Alliance travaillent d'arrache-pied pour essayer de
+0255.box@34.78-39.50 = reconstruire les infrastructures de Titan afin de fournir à la population le
+0255.box@39.50-42.70 = ravitaillement et les matières premières nécessaires pour l'effort de guerre.
+0255.box@43.18-45.26 = Les représentants de l'Alliance en charge des questions de
+0255.box@45.26-48.22 = crimes de guerre ont commencé leur investigation sur Titan.
+0255.box@48.62-52.46 = Il semble qu'environ mille corps étaient déjà découverts près de Talius.
+0255.box@53.10-55.26 = Des nouvelles récentes indiquent que la flotte de l'Alliance
+0255.box@55.26-57.82 = s'est encore heurtée violemment aux forces de la coalition.
+0255.box@58.30-63.02 = Lors des raids dans les cieux, les Tigres aidés par les Cougars et d'autres unités ont détruit le
+0255.box@63.02-67.74 = vaisseau de commandement de la seconde flotte de la coalition, le Varyag et ses vaisseaux de soutien.
+0255.box@68.22-71.42 = Cela signifie que la coalition ne pourra plus menacer Titan avant longtemps.
+0255.box@71.90-75.58 = C'était Heidi Moore qui vous donne rendez-vous pour notre prochain bulletin d'information.
+
+# 0265.box
+0265.box@0.00-1.92 = Vingt et un janvier deux mille cent soixante deux.
+0265.box@2.40-5.52 = Ici Heidi Moore pour le bulletin d'information de ACN.
+0265.box@6.40-9.60 = Les forces de l'Alliance, après s'être regroupées autour de Titan pour les besoins
+0265.box@9.60-13.76 = de réparation et de ravitaillement, ont repris leur offensive contre la coalition.
+0265.box@14.64-19.60 = L'Alliance se déplace vers l'anneau stratégique de Jupiter contenant les lunes Europe, Ganymède et Io.
+0265.box@20.59-23.63 = La libération de ces lunes, ainsi que leur puissance industrielle,
+0265.box@24.03-26.03 = devrait permettre de modifier le cours de la guerre.
+0265.box@27.34-31.26 = Les forces de l'Alliance ont jusqu'à présent payé le prix fort pour pouvoir repousser la coalition.
+0265.box@32.22-36.86 = Avec la perte de plusieurs vaisseaux et d'escadrons de vétérans tels que les Vampires et les Ronins,
+0265.box@37.18-40.54 = l'Alliance s'est qu'elle doit remettre à flot l'économie de Titan pour se renforcer.
+0265.box@41.42-43.50 = Cependant, le recrutement ne sera pas un problème.
+0265.box@43.98-46.46 = Depuis la libération de Titan, les volontaires ne manquent pas.
+0265.box@47.50-51.34 = C'était Heidi Moore qui vous donne rendez-vous pour notre prochain bulletin d'information.
+
+# 0275.box
+0275.box@0.00-2.08 = 16 février 2162.
+0275.box@2.48-5.44 = Ici Heidi Moore pour le bulletin d'information de ACN.
+0275.box@6.19-8.83 = Le haut commandement de l'Alliance a annoncé que le Yamato et les
+0275.box@8.83-12.91 = Tigres volants du 45e ont attaqué et détruit le vaisseau de la coalition.
+0275.box@13.47-16.83 = C'est Espekov et son contingent de chasseurs, la Garde noire.
+0275.box@17.47-19.87 = Cette action a entraîné des réjouissances dans toute l'Alliance,
+0275.box@20.11-25.23 = car l'escadron de la coalition et son vaisseau mère étaient considérés comme responsables de la destruction
+0275.box@25.23-30.19 = des escadrons d'élite de l'Alliance et de certaines des pires atrocités commises dans le cadre du conflit.
+0275.box@30.91-34.11 = Les Tigres du 45e, un escadron formé il y a moins de deux ans,
+0275.box@34.43-37.79 = a prouvé qu'il était sans conteste le premier escadron de cette guerre.
+0275.box@38.19-42.35 = Les rapports indiquent que le criminel de guerre Ivan Petrov s'est échappé pendant l'assaut,
+0275.box@42.75-46.19 = mais les responsables de l'Alliance jurent qu'il affrontera la justice sans tarder.
+0275.box@46.67-49.79 = D'autres unités de la flotte de l'Alliance ont également progressé,
+0275.box@49.87-52.83 = faisant ainsi avancer la ligne de front vers la région de Jupiter.
+0275.box@53.31-57.15 = Cependant, une fois encore, on annonce que la coalition prépare un nouvel assaut contre
+0275.box@57.15-61.39 = les forces de l'Alliance grâce à de nouvelles flottes construites sur Terre et sur Mars.
+0275.box@61.79-65.47 = C'était Heidi Moore qui vous donne rendez-vous pour notre prochain bulletin d'information.
+
+# enr_acn.box
+enr_acn.box@0.17-2.81 = L'écran que vous regardez vous permettra d'avoir un point
+enr_acn.box@2.81-5.77 = de vue plus général de la guerre grâce aux nouvelles d'ACN.
+enr_acn.box@6.49-9.61 = Regardez-les de temps à autre, on pourrait même y entendre parler de nous.
+
+# enr_cd.box
+enr_cd.box@0.20-3.72 = Le lecteur de C D est fourni pour votre divertissement et relaxation.
+enr_cd.box@4.52-8.60 = Je ne sais pas ce qu'on peut écouter en ce moment, mais vous devriez trouver quelque chose que vous aimez.
+
+# enr_intro.box
+enr_intro.box@0.20-1.88 = Ok les recrues, écoutez bien.
+enr_intro.box@2.92-5.32 = Tout d'abord, je voudrais vous accueillir à bord de l'ANS Reliant.
+enr_intro.box@6.76-12.28 = Mon nom est Maria Enriquez, chef d'escadron, et je suis l'officier commandant le 45e escadron de volontaires.
+enr_intro.box@12.87-16.87 = Je sais que vous êtes tous conscients que le rapport de force est loin d'être en notre faveur.
+enr_intro.box@17.27-19.91 = Notre flotte a subi de lourdes pertes infligées par la coalition.
+enr_intro.box@20.47-24.87 = Quoi qu'il en soit, le haut commandement a un plan stratégique pour reconquérir nos territoires,
+enr_intro.box@25.11-28.95 = libérer notre peuple et détruire la menace de la coalition une fois pour toutes.
+enr_intro.box@29.83-33.99 = Je n'exige de vous que trois choses : suivre mes ordres au pied de la lettre.
+enr_intro.box@35.08-37.00 = Volez en combat jusqu'à vos limites.
+enr_intro.box@37.96-41.08 = Et pour finir, revenir entier, vous et votre vaisseau.
+enr_intro.box@42.60-45.24 = Rappelez-vous ça et tout ira parfaitement bien.
+enr_intro.box@46.28-49.56 = Et maintenant, je voudrais passer en revue l'équipement de votre dortoir.
+enr_intro.box@50.89-53.45 = L'écran que vous regardez vous permettra d'avoir un point
+enr_intro.box@53.45-56.49 = de vue plus général de la guerre grâce aux nouvelles d'ACN.
+enr_intro.box@57.21-58.71 = Regardez-les de temps à autre.
+enr_intro.box@58.65-60.33 = On pourrait même y entendre parler de nous.
+
+# enr_itac.box
+enr_itac.box@0.43-4.03 = Le terminal Itac est une base de données qui vous aidera à mieux préparer vos combats.
+enr_itac.box@4.51-7.15 = C'est ici qu'en lieu les débriefings et que vous prendrez
+enr_itac.box@7.15-10.03 = connaissance des informations confidentielles sur vos objectifs.
+
+# enr_locker.box
+enr_locker.box@0.32-1.84 = Votre coffre est sous votre lit.
+enr_locker.box@2.56-5.84 = C'est la meilleure place pour y ranger les médailles si vous en receviez,
+enr_locker.box@6.24-8.00 = ainsi que les autres objets de valeur.
+enr_locker.box@8.48-10.88 = Toute personne découverte avec des produits de contrebande
+enr_locker.box@10.88-13.68 = ou des documents louche sera immédiatement mise aux arrêts.
+
+# Enr_outro.box
+enr_outro.box@0.20-1.70 = Voilà.
+enr_outro.box@1.24-2.92 = Prenez un peu de temps pour vous familiariser.
+enr_outro.box@3.56-8.12 = Je vous vois bientôt dans la salle de briefing et rappelez-vous, nous avons une guerre à gagner.
+
+# enr_simpod.box
+enr_simpod.box@0.16-2.56 = Le simulateur vous apprendra le pilotage des chasseurs.
+enr_simpod.box@2.96-4.96 = Je vous recommande vivement de suivre les programmes
+enr_simpod.box@4.96-7.44 = d'entraînement avant de partir pour votre première mission.

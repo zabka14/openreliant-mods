@@ -30,6 +30,31 @@ the official French version of each line.
 correction changed most from what Whisper heard. To correct a subtitle, change its line in
 `subtitles.txt`.
 
+## Movies and Enriquez's scenes
+
+The end of `subtitles.txt`, after the comment "Vidéos et scènes d'Enriquez", gives timed cues for
+the French release's movies (`.bik`: briefings, news threads, chapters, ceremonies, hangars, the
+intro) and for Enriquez's scenes (`.box`: her tour of the Reliant and the television's news
+reports). Each cue is the file's name, `@`, and when it shows in seconds:
+`new_m01.bik@4.78-7.12 = ...`. They need an OpenReliant that shows movie subtitles
+([OpenReliant/openreliant#1675](https://github.com/OpenReliant/openreliant/pull/1675)).
+
+1. **The recordings.** `sltool hog extract` takes the movies out of the French release's
+   `CD1.HOG` and `CD2.HOG`, and their sound is saved as 16 kHz mono WAV files. `sltool speech
+   decode` does the same for the scenes.
+2. **The transcript.** [`tools/qwen_transcribe.py`](tools/qwen_transcribe.py) finds the speech
+   with Silero VAD, transcribes it with Qwen3-ASR-1.7B, and times each word with
+   Qwen3-ForcedAligner-0.6B. Cues end at a sentence's end and hold at most 110 characters. The
+   model gets the game's names as context ([`tools/context_fr.txt`](tools/context_fr.txt)). Over
+   music it can recite that context, so a piece that repeats seven of its words in a row is
+   transcribed again without it.
+3. **The file.** [`tools/split_qwen.py`](tools/split_qwen.py) separates the movies from the
+   scenes, and [`tools/movie_cues.py`](tools/movie_cues.py) writes the entries. It leaves out the
+   usual hallucinations over music and fixes the names the models mishear
+   ([`tools/names_fr.py`](tools/names_fr.py)), spelled as the French release's ITAC writes them.
+
+The cues are a machine transcript and have not been reviewed by ear yet.
+
 ## The thumbnail
 
 `mod.svg` is the drawing of Subtitles (English) and Polski with its own name. `mod.png` is made
